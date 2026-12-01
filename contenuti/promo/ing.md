@@ -1,13 +1,13 @@
 # ING — 50€
 
-> Generato da data.js il 30 novembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Scade il 20 dicembre · Banca · Conto + carta, spesa 150€ · paga: Cashback entro il 31/03/2027
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/ing.html?utm_source=ig&utm_campaign=storia-ing`
-- TikTok: `https://www.goatlink.it/ing.html?utm_source=tiktok&utm_campaign=ing-202611`
-- Canale WhatsApp: `https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202611`
+- TikTok: `https://www.goatlink.it/ing.html?utm_source=tiktok&utm_campaign=ing-202612`
+- Canale WhatsApp: `https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202612`
 
 ## Reel 1 — Tutorial
 
@@ -81,7 +81,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli.
 
-Guida completa 👉 https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202611
+Guida completa 👉 https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202612
 Per il codice amico scrivici in privato.
 
 _Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._

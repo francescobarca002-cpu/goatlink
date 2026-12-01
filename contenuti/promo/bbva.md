@@ -1,13 +1,13 @@
 # BBVA — 10€
 
-> Generato da data.js il 30 novembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Banca · 1 spesa di qualsiasi importo · paga: Pagato in pochi giorni
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/bbva.html?utm_source=ig&utm_campaign=storia-bbva`
-- TikTok: `https://www.goatlink.it/bbva.html?utm_source=tiktok&utm_campaign=bbva-202611`
-- Canale WhatsApp: `https://www.goatlink.it/bbva.html?utm_source=canale&utm_campaign=bbva-202611`
+- TikTok: `https://www.goatlink.it/bbva.html?utm_source=tiktok&utm_campaign=bbva-202612`
+- Canale WhatsApp: `https://www.goatlink.it/bbva.html?utm_source=canale&utm_campaign=bbva-202612`
 
 ## Reel 1 — Tutorial
 
@@ -80,7 +80,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni.
 
-Guida completa 👉 https://www.goatlink.it/bbva.html?utm_source=canale&utm_campaign=bbva-202611
+Guida completa 👉 https://www.goatlink.it/bbva.html?utm_source=canale&utm_campaign=bbva-202612
 Per il codice amico scrivici in privato.
 
 _Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._

@@ -1,6 +1,6 @@
 # Kit WhatsApp Business
 
-> Generato da data.js il 30 novembre 2026. Si carica **una volta** nell'app
+> Generato da data.js il 1 dicembre 2026. Si carica **una volta** nell'app
 > (Impostazioni → Strumenti per l'azienda) e si aggiorna quando cambia il catalogo:
 > il piano del giorno avvisa quando una risposta rapida va aggiunta, cambiata o tolta.
 > Codici e link di invito non vanno MAI scritti qui: si incollano solo nell'app.
@@ -42,10 +42,8 @@ Ecco le promo attive oggi 👇
 • pump.fun — 10$–50$
 • Coinbase — 20€
 • Crédit Agricole — 50€
-• MyFin — 10€
 • Buddybank — 50€
 • ING — 50€
-• Fineco — 50€
 
 Dimmi quale ti interessa e ti mando i passaggi.
 Le prime della lista sono quelle che pagano prima.
@@ -73,7 +71,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 21 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 17 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -240,39 +238,6 @@ Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/creditagricole.html
 ```
 
-### `/myfin` — MyFin: apertura (1° messaggio)
-
-Sostituisci [CODICE] con il tuo codice amico **solo dentro l'app**: qui non va mai scritto.
-
-```
-Ciao! 🐐 *MyFin* (10€), si fa così:
-
-1. Scarica l'app MyFin e registrati inserendo il codice. Il piano Standard, gratuito, basta.
-2. Verifica l'identità con un documento: può volerci qualche ora.
-
-👉 Codice amico: [CODICE]
-
-Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
-```
-
-### `/myfin2` — MyFin: dopo l'apertura (quando risponde FATTO)
-
-```
-Perfetto! 🙌 Ultimi passi per *MyFin*:
-
-3. Crea la carta virtuale gratuita e caricaci almeno 11€ da un altro tuo conto.
-4. Compra qualcosa sopra i 10€ (non 10€ esatti) da un negozio, online o in fisico.
-5. I 10€ arrivano sul conto entro 72 ore.
-
-❌ Lo perdi se:
-• paghi esattamente 10€ invece di qualcosa in più
-• usi la carta per ricaricare un altro conto o wallet (PayPal, Revolut…)
-• hai già un profilo MyFin
-
-Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
-Guida completa: https://www.goatlink.it/myfin.html
-```
-
 ### `/buddybank` — Buddybank: apertura (1° messaggio)
 
 Sostituisci [CODICE] con il tuo codice amico **solo dentro l'app**: qui non va mai scritto.
@@ -341,38 +306,4 @@ Perfetto! 🙌 Ultimi passi per *ING*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/ing.html
-```
-
-### `/fineco` — Fineco: apertura (1° messaggio)
-
-Sostituisci [CODICE] con il tuo codice amico **solo dentro l'app**: qui non va mai scritto.
-
-```
-Ciao! 🐐 *Fineco* (50€), si fa così:
-
-1. Apri il conto su finecobank.com o dall'app entro il 30/11/2026.
-2. Durante la procedura inserisci il codice amico nel campo dedicato: dopo non si può più.
-3. Attiva i codici di accesso quando arrivano.
-
-👉 Codice amico: [CODICE]
-
-Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
-```
-
-### `/fineco2` — Fineco: dopo l'apertura (quando risponde FATTO)
-
-```
-Perfetto! 🙌 Ultimi passi per *Fineco*:
-
-4. Entro il 05/02/2027 completa una di queste strade: stipendio o pensione accreditati sul conto, 5 ordini di borsa, oppure 2.500€ di pagamenti con la carta.
-5. Tra il 23/02 e il 16/03/2027 firma in app l'integrazione contrattuale: senza quella firma niente bonus.
-6. I 50€ arrivano sul conto, meno la ritenuta del 26%.
-
-❌ Lo perdi se:
-• non metti il codice durante l'apertura, o ci metti un codice promo trading al suo posto
-• salti la firma tra il 23/02 e il 16/03/2027
-• sei cliente Fineco o lo sei stato negli ultimi due anni
-
-Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
-Guida completa: https://www.goatlink.it/fineco.html
 ```
