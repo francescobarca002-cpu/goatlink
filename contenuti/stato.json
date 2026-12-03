@@ -1,5 +1,5 @@
 {
- "data": "2026-12-01",
+ "data": "2026-12-03",
  "attive": [
   "bbva",
   "buddybank",
@@ -10,10 +10,7 @@
   "revolut"
  ],
  "nuove": [],
- "finite": [
-  "fineco",
-  "myfin"
- ],
- "scelta": "coinbase",
- "scelta_ieri": "pumpfun"
+ "finite": [],
+ "scelta": "ing",
+ "scelta_ieri": null
 }
