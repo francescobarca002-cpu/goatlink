@@ -2,62 +2,63 @@
 
 > Generato da data.js. [Calendario 14 giorni](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/calendario.md) · [Kit WhatsApp Business](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/whatsapp-business.md)
 
-## Domenica 6 dicembre 2026
-- **⏳ ING scade tra 14 giorni (20 dicembre)** — Reel 2 (Conviene davvero?) + post canale → [kit ing](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/ing.md)
-- **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+## Lunedì 7 dicembre 2026
+- **🎬 Contenuto del giorno: Buddybank** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
+- **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)
 
 ---
 
-### BBVA — Reel 1 — Tutorial
+### Buddybank — Reel 1 — Tutorial
 
 **Formato:** registrazione schermo dell'app + testo a video. 30–45 secondi.
 
-- **Gancio (0–3 s), testo a video:** "BBVA: 10€ in 10 minuti. Ti faccio vedere come."
-- **Contesto (3–8 s):** "La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni."
+- **Gancio (0–3 s), testo a video:** "Buddybank: 50€ in 10 minuti. Ti faccio vedere come."
+- **Contesto (3–8 s):** "Il bonus più facile rispetto allo sforzo richiesto: un pagamento da 10€ e hai finito, e i 50€ arrivano cash sul conto."
 - **Passaggi (8–35 s)**, uno per schermata:
-  1. Scarica l'app BBVA
-  2. Al quarto passaggio inserisci il codice promo
-  3. Accetta i termini della promo Passaparola
-  4. Ricarica il conto e fai con la Carta di Debito BBVA un acquisto di qualsiasi…
-  5. Se Apple Pay non si attiva subito, usa la carta manualmente la prima volta
-  (gli altri 1 passaggi sono nella guida)
-- **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: pagato in pochi giorni."
+  1. Apri il conto dal sito buddy.unicredit.it
+  2. Nella prima schermata ti viene chiesto il codice promo
+  3. Scegli la carta di debito MyOne in versione solo digitale
+  4. Completa l'apertura con documento e selfie, poi aspetta l'email di conferma
+  5. Quando il conto è attivo, caricalo con un bonifico da 11€ da un altro conto tuo
+  (gli altri 4 passaggi sono nella guida)
+- **Attenzione (35–40 s):** "Ti chiede di muovere 11€, che restano tuoi. Il premio: entro 90 giorni, prelevabile."
 - **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
 - **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
 
 **Caption**
 
 ```
-BBVA: 10€ di bonus, 10 minuti da telefono.
+Buddybank: 50€ di bonus, 10 minuti da telefono.
 
-Cosa chiede: 1 spesa di qualsiasi importo.
-Quando paga: Pagato in pochi giorni.
-Non devi lasciare soldi fermi.
-Tempo: finché la promo resta attiva.
+Cosa chiede: Ricarica 11€ + spesa da 10€.
+Quando paga: Entro 90 giorni, prelevabile.
+Ti chiede di muovere 11€, che restano tuoi.
+Tempo: entro il 20 gennaio.
 
-La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni.
+Il bonus più facile rispetto allo sforzo richiesto: un pagamento da 10€ e hai finito, e i 50€ arrivano cash sul conto.
 
 👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
 
 Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
-#bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #bbva
+#bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #buddybank
 ```
 
-### ING — post per il canale
+### Riepilogo settimanale
 
 ```
-*ING — 50€*
-⏱ 15 minuti · Facile
-📋 Conto + carta, spesa 150€
-💸 Cashback entro il 31/03/2027
-📅 Entro il 20 dicembre
+*Le promo attive questa settimana* 🐐
+• *Revolut* — 15€ · 3 spese da 5€
+• *BBVA* — 10€ · 1 spesa di qualsiasi importo
+• *pump.fun* — 10$–50$ · acquisto pari al massimo mostrato in app
+• *Coinbase* — 20€ · deposito + trade min. 21€
+• *Crédit Agricole* — 50€ · 1 transazione + carta visa
+• *Buddybank* — 50€ · ricarica 11€ + spesa da 10€
+• *ING* — 50€ · conto + carta, spesa 150€
 
-Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli.
-
-Guida completa 👉 https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202612
-Per il codice amico scrivici in privato.
+Senza muovere capitale ne puoi prendere fino a 180€ in tutto.
+Tutte le guide 👉 https://www.goatlink.it/?utm_source=canale&utm_campaign=riepilogo-20261207
 
 _Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
 ```
