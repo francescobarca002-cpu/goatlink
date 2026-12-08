@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-08",
  "attive": [
   "bbva",
   "buddybank",
@@ -11,6 +11,6 @@
  ],
  "nuove": [],
  "finite": [],
- "scelta": "buddybank",
- "scelta_ieri": "bbva"
+ "scelta": "coinbase",
+ "scelta_ieri": "buddybank"
 }

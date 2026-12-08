@@ -1,6 +1,6 @@
 # ING — 50€
 
-> Generato da data.js il 7 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 8 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Scade il 20 dicembre · Banca · Conto + carta, spesa 150€ · paga: Cashback entro il 31/03/2027
 
 Link da usare (contano i clienti per canale):
