@@ -127,4 +127,4 @@ Guida completa: https://www.goatlink.it/revolut.html
 
 - **A metà strada** (circa una settimana dopo il FATTO): "Ciao! Come va con Revolut? 🐐 Ti ricordo cosa manca: fai 3 spese da 5€ l'una entro 30 giorni. Se l'hai già fatto, perfetto: ora si aspetta. Se ti blocchi scrivimi."
 - **In attesa del premio:** "Tutto fatto con Revolut 👌 Ora si aspetta l'accredito (Pagato in 2 giorni). Non chiudere il conto e non svuotarlo prima dell'accredito."
-- **Bonus successivo:** "Ciao! Il bonus Revolut è arrivato? 🎉 Se ti è piaciuto, il prossimo che ti consiglio è *BBVA* (10€): 1 spesa di qualsiasi importo, circa 10 minuti. Ti mando i passaggi?"
+- **Bonus successivo:** "Ciao! Il bonus Revolut è arrivato? 🎉 Se ti è piaciuto, il prossimo che ti consiglio è *Peanut* (10$): 100$ di spesa con la carta, circa 15 minuti. Ti mando i passaggi?"

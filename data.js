@@ -583,6 +583,115 @@ const BONUSES = [
     ]
   },
   {
+    "slug": "peanut",
+    "capitale": 105,
+    "name": "Peanut",
+    "category": "Crypto",
+    "logo": null,
+    "emoji": "🥜",
+    "amount": 10,
+    "currency": "$",
+    "amountLabel": "10$",
+    "minutes": 15,
+    "difficulty": "Medio",
+    "badge": "Nuova",
+    "payout": "In Rewards in 1-2 giorni, si usa sugli acquisti",
+    "deposit": "100$ di spesa con la carta",
+    "expires": "2027-01-07",
+    "updated": "2026-12-16",
+    "featured": false,
+    "countInTotal": false,
+    "source": "https://peanut.me/en/help/rewards-earning",
+    "seo_title": "Bonus Peanut 10$ di benvenuto (codice invito) — guida 2027 | GoatLink",
+    "summary": "Wallet in dollari digitali con carta virtuale Visa gratuita. Ti registri con un invito entro il <strong>7 gennaio 2027</strong>, spendi <strong>100$</strong> con la carta entro il 6 febbraio e ricevi 10$ in Rewards, che ti tornano indietro sui pagamenti successivi.",
+    "code": null,
+    "steps": [
+      "Registrati su Peanut dal link di invito. Alla domanda «Sei stato invitato da un amico?» inserisci il <strong>codice invito</strong>: scrivimi su WhatsApp e te lo passo in privato.",
+      "Completa la <strong>verifica dell'identità</strong>.",
+      "Deposita almeno <strong>105$</strong>, con bonifico SEPA in euro o in crypto. Il cambio da euro a dollari ha un costo già compreso nel tasso che vedi prima di confermare: tieni un piccolo margine sopra i 100$.",
+      "Attiva la <strong>carta virtuale gratuita</strong>.",
+      "Fai acquisti con la carta per almeno <strong>100$ in totale</strong>, anche in più volte, entro il <strong>06/02/2027</strong>. Contano i pagamenti con carta; non contano trasferimenti, prelievi, pagamenti a te stesso e pagamenti poi rimborsati.",
+      "I <strong>10$</strong> compaiono nella sezione Rewards come «in arrivo» per 1-2 giorni, poi diventano disponibili (salvo verifiche).",
+      "Usali entro <strong>3 mesi</strong>: sui pagamenti successivi con la carta Peanut ti restituisce l'importo dai Rewards in dollari digitali sul saldo. I Rewards non si spostano sul saldo da soli."
+    ],
+    "corta": {
+      "apri": [
+        "Registrati dal link di invito <strong>entro il 07/01/2027</strong> e inserisci il codice che ti passo.",
+        "Verifica l'identità, deposita circa <strong>105$</strong> e attiva la carta virtuale."
+      ],
+      "poi": [
+        "Entro il 06/02/2027 spendi <strong>100$</strong> con la carta, anche in più acquisti.",
+        "I 10$ arrivano in Rewards in 1-2 giorni.",
+        "Usali entro 3 mesi: sui pagamenti successivi con la carta ti tornano sul saldo."
+      ],
+      "perdi": [
+        "non inserisci il codice invito durante la registrazione",
+        "conti trasferimenti, prelievi o pagamenti a te stesso per arrivare a 100$",
+        "non usi i Rewards entro 3 mesi"
+      ]
+    },
+    "rules_ok": [
+      "La promo vale nei <strong>27 paesi dell'Unione Europea</strong>, quindi anche in Italia.",
+      "Valgono i pagamenti con la <strong>carta Peanut</strong>, nei negozi e online. Il regolamento conta anche i pagamenti QR a un'attività, ma solo in Argentina e Brasile.",
+      "Carta virtuale gratuita: emissione e ricariche senza costi, nessun canone mensile e nessun saldo minimo.",
+      "Deposito in euro con bonifico SEPA da 1€ in su, senza commissione fissa di Peanut.",
+      "Anche io, che ti invito, ricevo 20$ in Rewards quando arrivi a 100$ di spesa, e altri 10$ se arrivi a 250$. Te lo dico perché è giusto che tu lo sappia: il tuo bonus non cambia."
+    ],
+    "rules_ko": [
+      "<strong>Peanut non è una banca.</strong> I soldi stanno nel wallet come dollari digitali e non hanno la garanzia del Fondo Interbancario dei depositi: tienici solo quello che ti serve per spendere.",
+      "Il bonus non è denaro sul saldo: è un credito <strong>Rewards</strong> che ti viene restituito solo quando paghi di nuovo con la carta. Per incassare i 10$ devi quindi spendere altri 10$, ed entro 3 mesi da quando diventano disponibili, poi scadono.",
+      "Spese in valuta diversa dal dollaro, come gli acquisti in euro: Visa applica il suo cambio più l'<strong>1%</strong>. Su 100$ di spesa è circa 1$, più il costo del cambio sul deposito.",
+      "<strong>Non contano</strong> trasferimenti, prelievi, pagamenti a te stesso e pagamenti rimborsati o stornati. Se arrivi a 100$ con un reso, quella spesa sparisce dal conteggio.",
+      "Il programma va avanti <strong>finché c'è budget</strong>: Peanut può chiuderlo prima del 7 gennaio senza preavviso. Ogni utente può far guadagnare al massimo 10 amici l'anno."
+    ],
+    "trick": {
+      "titolo": "Voucher Aircash e MuchBetter: non verificato",
+      "testo": "Su altre promo la soglia di spesa si raggiunge comprando voucher e riportandosi poi i soldi sul conto. Su Peanut non sappiamo ancora se questi acquisti vengano riconosciuti, mentre il regolamento esclude esplicitamente trasferimenti e pagamenti a te stesso.",
+      "rischio": "Con 100$ di soglia e tempo fino al 6 febbraio, conviene usare la carta per spese che faresti comunque (regali, spesa, abbonamenti) invece di rischiare il bonus."
+    },
+    "faq": [
+      {
+        "q": "Quanto vale il bonus Peanut?",
+        "a": "10$ in Rewards per chi si registra con un invito e spende 100$ con la carta Peanut. È la stagione di inviti partita il 30 novembre 2026."
+      },
+      {
+        "q": "Entro quando devo registrarmi?",
+        "a": "Entro il <strong>7 gennaio 2027</strong>. La spesa da 100$ conta fino al <strong>6 febbraio 2027</strong>. Il programma però dura finché c'è budget, quindi può chiudere prima."
+      },
+      {
+        "q": "Funziona dall'Italia?",
+        "a": "Sì: il regolamento include tutti i 27 paesi dell'Unione Europea. È escluso il Regno Unito."
+      },
+      {
+        "q": "Cosa conta come spesa?",
+        "a": "I pagamenti con la carta Peanut, nei negozi e online. Non contano trasferimenti, prelievi, pagamenti a te stesso e pagamenti poi rimborsati."
+      },
+      {
+        "q": "Posso prelevare i 10$?",
+        "a": "Non direttamente. I Rewards restano nella sezione Rewards e ti tornano indietro quando paghi con la carta: per esempio, paghi 10$ e Peanut ti rimette 10$ in dollari digitali sul saldo. Da lì puoi spenderli o prelevarli come il resto del saldo."
+      },
+      {
+        "q": "I Rewards scadono?",
+        "a": "Sì: <strong>3 mesi</strong> dopo che diventano disponibili. L'app ti mostra la data."
+      },
+      {
+        "q": "Quanto costa?",
+        "a": "La carta e il conto non hanno canone. I costi sono il cambio euro-dollaro sul deposito, compreso nel tasso che vedi prima di confermare, e l'1% di Visa sulle spese in euro: su 100$ di spesa restano comunque circa 8$ netti."
+      },
+      {
+        "q": "I soldi sono garantiti?",
+        "a": "No come in banca: Peanut non è una banca e il saldo in dollari digitali non ha la garanzia del Fondo Interbancario dei depositi. Deposita solo quello che spendi."
+      }
+    ],
+    "why": "Funziona con spese che faresti comunque: se hai acquisti in programma, li fai con la carta Peanut e ti tornano 10$. Non serve stipendio né capitale da lasciare fermo.",
+    "pros": [
+      "Disponibile in tutta l'UE",
+      "Carta virtuale gratuita",
+      "Nessun canone né saldo minimo",
+      "Rewards visibili in 1-2 giorni"
+    ]
+  },
+  {
     "slug": "kast",
     "capitale": 105,
     "name": "KAST",

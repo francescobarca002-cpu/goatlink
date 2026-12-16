@@ -8,14 +8,16 @@
   "fineco",
   "ing",
   "myfin",
+  "peanut",
   "pumpfun",
   "revolut"
  ],
  "nuove": [
   "fineco",
-  "myfin"
+  "myfin",
+  "peanut"
  ],
  "finite": [],
- "scelta": "ing",
+ "scelta": "pumpfun",
  "scelta_ieri": null
 }

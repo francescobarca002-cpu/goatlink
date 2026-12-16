@@ -40,6 +40,7 @@ Nuovo contatto · Passaggi inviati · Attende accredito · Completato · Da ripr
 ```
 Ecco le promo attive oggi 👇
 • Revolut — 15€
+• Peanut — 10$
 • BBVA — 10€
 • pump.fun — 35$
 • Coinbase — 20€
@@ -101,7 +102,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 25 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 27 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -134,6 +135,39 @@ Perfetto! 🙌 Ultimi passi per *Revolut*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/revolut.html
+```
+
+### `/peanut` — Peanut: apertura (1° messaggio)
+
+Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va mai scritto.
+
+```
+Ciao! 🐐 *Peanut* (10$), si fa così:
+
+1. Registrati dal link di invito entro il 07/01/2027 e inserisci il codice che ti passo.
+2. Verifica l'identità, deposita circa 105$ e attiva la carta virtuale.
+
+👉 Link di invito: [LINK]
+
+Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
+```
+
+### `/peanut2` — Peanut: dopo l'apertura (quando risponde FATTO)
+
+```
+Perfetto! 🙌 Ultimi passi per *Peanut*:
+
+3. Entro il 06/02/2027 spendi 100$ con la carta, anche in più acquisti.
+4. I 10$ arrivano in Rewards in 1-2 giorni.
+5. Usali entro 3 mesi: sui pagamenti successivi con la carta ti tornano sul saldo.
+
+❌ Lo perdi se:
+• non inserisci il codice invito durante la registrazione
+• conti trasferimenti, prelievi o pagamenti a te stesso per arrivare a 100$
+• non usi i Rewards entro 3 mesi
+
+Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
+Guida completa: https://www.goatlink.it/peanut.html
 ```
 
 ### `/bbva` — BBVA: apertura (1° messaggio)
