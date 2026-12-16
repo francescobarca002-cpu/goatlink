@@ -46,7 +46,7 @@
 //                 revisione c'e' stata davvero.
 // ============================================================
 
-const CATALOGO_VERIFICATO = "2026-12-16"; // revisione completa sulle fonti ufficiali: BBVA cashback e tasso 4,25% fino al 27/01/2027, MyFin campagna di dicembre, Fineco/Trading 212/Isybank/Tinaba/KAST senza nuova edizione
+const CATALOGO_VERIFICATO = "2026-12-16"; // revisione completa sulle fonti ufficiali: BBVA cashback e tasso 4,25% fino al 27/01/2027, MyFin campagna di dicembre, Trading 212 nuova campagna 15/12/2026–14/01/2027, Fineco/Isybank/Tinaba/KAST senza nuova edizione
 
 const TODAY = new Date(); // usato per calcolare automaticamente lo stato "scaduto"
 
@@ -1351,15 +1351,15 @@ const BONUSES = [
     "amountLabel": "8€–100€",
     "minutes": 15,
     "difficulty": "Facile",
-    "badge": "Nuova edizione",
+    "badge": "È tornata",
     "payout": "Azione entro 3 giorni lavorativi",
     "deposit": "Deposito min. 10€",
-    "expires": "2026-11-03",
-    "updated": "2026-10-31",
+    "expires": "2027-01-14",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": false,
     "source": "https://helpcentre.trading212.com/hc/en-us/articles/360007291258-Invite-Your-Friends-Get-Free-Fractional-Shares",
-    "summary": "È tornata: apri un conto Invest dal link di un amico entro il <strong>3 novembre</strong>, verifica l'identità e deposita entro 10 giorni. Ricevi un'azione scelta a caso che vale da 8€ a 100€.",
+    "summary": "È tornata: apri un conto Invest dal link di un amico entro il <strong>14 gennaio</strong>, verifica l'identità e deposita entro 10 giorni. Ricevi un'azione scelta a caso che vale da 8€ a 100€.",
     "code": null,
     "steps": [
       "Procurati il <strong>link di invito</strong>. Lo può dare solo chi ha già un conto Trading 212 Invest: scrivimi su WhatsApp e te lo passo in privato.",
@@ -1369,8 +1369,24 @@ const BONUSES = [
       "Entro <strong>3 giorni lavorativi</strong> ricevi l'azione premio, scelta a caso con un valore fra 8€ e 100€.",
       "Puoi venderla subito. Il contante che ne ricavi si preleva dopo <strong>30 giorni</strong> dall'accredito."
     ],
+    "corta": {
+      "apri": [
+        "Scrivimi su WhatsApp: ti passo il <strong>link di invito</strong>.",
+        "Registrati dal link <strong>entro il 14/01/2027</strong> e apri il <strong>conto Invest</strong>, non il CFD."
+      ],
+      "poi": [
+        "Verifica l'identità e deposita almeno <strong>10€</strong> entro 10 giorni.",
+        "Entro 3 giorni lavorativi ricevi un'azione che vale da 8€ a 100€.",
+        "Puoi venderla subito: i soldi si prelevano dopo 30 giorni."
+      ],
+      "perdi": [
+        "apri il conto CFD invece dell'Invest",
+        "non verifichi e non depositi entro 10 giorni",
+        "prelevi tutto o chiudi il conto subito dopo l'azione"
+      ]
+    },
     "rules_ok": [
-      "La campagna «Invita un amico» è attiva dal <strong>21/09/2026 al 03/11/2026</strong>. Il conto va aperto dentro queste date.",
+      "La campagna «Invita un amico» è attiva dal <strong>15/12/2026 al 14/01/2027</strong> e vale anche per l'Italia. Il conto va aperto dentro queste date: il tempo che resta lo vedi in app, in Menu → Invita amici.",
       "L'azione è gratis: il suo valore può salire o scendere, ma riscattarla non ti fa perdere niente.",
       "Il deposito resta tuo. Il blocco di 30 giorni riguarda solo il valore dell'azione premio.",
       "Se ti sei registrato senza passare dal link, puoi ancora partecipare inserendo l'ID di invito dal menu dei codici promozionali, subito dopo l'apertura del conto.",
@@ -1383,6 +1399,7 @@ const BONUSES = [
       "Il deposito minimo lo fissa Trading 212 paese per paese. Prima di depositare controlla la cifra nella sezione delle azioni gratuite del menu ☰.",
       "I 100€ sono il tetto, non quello che ti aspetta. Il valore è estratto a caso: ragiona sugli 8€ e considera il resto fortuna.",
       "Vendere l'azione non accorcia il blocco: il contante resta fermo 30 giorni dall'accredito in ogni caso.",
+      "<strong>Non svuotare il conto subito.</strong> Se chiudi il conto o prelevi tutto poco dopo aver ricevuto l'azione, Trading 212 può riprendersela. Lascia il deposito lì almeno per qualche settimana.",
       "Il regolamento lascia a te ogni implicazione fiscale del premio."
     ],
     "seo_title": "Bonus Trading 212: azione gratis da 8€ a 100€ (Invita un amico) — guida 2026 | GoatLink",
@@ -1393,7 +1410,7 @@ const BONUSES = [
       },
       {
         "q": "Entro quando devo aprire il conto?",
-        "a": "La campagna in corso va dal <strong>21 settembre al 3 novembre 2026</strong>. Da quando crei il conto hai poi 10 giorni per completare verifica e deposito."
+        "a": "La campagna in corso va dal <strong>15 dicembre 2026 al 14 gennaio 2027</strong>. Da quando crei il conto hai poi 10 giorni per completare verifica e deposito."
       },
       {
         "q": "Quanto devo depositare?",
