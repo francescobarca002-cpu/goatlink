@@ -1,6 +1,6 @@
 # BBVA — 10€
 
-> Generato da data.js il 11 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 16 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Banca · 1 spesa di qualsiasi importo · paga: Pagato in pochi giorni
 
 Link da usare (contano i clienti per canale):
@@ -34,7 +34,7 @@ Link da usare (contano i clienti per canale):
 - **Cosa chiede (3–10 s):** "1 spesa di qualsiasi importo. Ci metti circa 10 minuti."
 - **Pro (10–20 s):**
   - ✅ Nessun importo minimo di spesa
-  - ✅ Cumulabile con il cashback 4%
+  - ✅ Cumulabile con il cashback 4,25%
   - ✅ Bonifici e F24 gratuiti
 - **Contro (20–28 s):**
   - ⚠️ leggi bene i passaggi: un errore e il premio salta

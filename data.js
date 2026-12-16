@@ -46,7 +46,7 @@
 //                 revisione c'e' stata davvero.
 // ============================================================
 
-const CATALOGO_VERIFICATO = "2026-11-09"; // revisione completa sulle fonti ufficiali: nuove edizioni ING VI, Crédit Agricole Novembre 2026, MyFin novembre; Coinbase 90 giorni
+const CATALOGO_VERIFICATO = "2026-12-16"; // revisione completa sulle fonti ufficiali: BBVA cashback e tasso 4,25% fino al 27/01/2027, MyFin campagna di dicembre, Fineco/Trading 212/Isybank/Tinaba/KAST senza nuova edizione
 
 const TODAY = new Date(); // usato per calcolare automaticamente lo stato "scaduto"
 
@@ -154,7 +154,7 @@ const BONUSES = [
     "payout": "Buono Regalo Amazon.it",
     "deposit": "1 transazione + carta Visa",
     "expires": "2027-01-12",
-    "updated": "2026-11-17",
+    "updated": "2026-12-16",
     "featured": true,
     "countInTotal": true,
     "source": "https://www.credit-agricole.it/privati/conti/promozioni/invita-un-amico",
@@ -251,7 +251,7 @@ const BONUSES = [
     "payout": "Cashback entro il 31/03/2027",
     "deposit": "Conto + carta, spesa 150€",
     "expires": "2026-12-20",
-    "updated": "2026-11-17",
+    "updated": "2026-12-16",
     "featured": true,
     "countInTotal": true,
     "source": "https://www.ing.it/invita-i-tuoi-amici-in-ING.html",
@@ -487,7 +487,7 @@ const BONUSES = [
     "payout": "Entro 90 giorni, prelevabile",
     "deposit": "Ricarica 11€ + spesa da 10€",
     "expires": "2027-01-20",
-    "updated": "2026-11-25",
+    "updated": "2026-12-16",
     "featured": true,
     "countInTotal": true,
     "source": "https://www.buddy.unicredit.it/tutti-prodotti/conto-genius-buddy/",
@@ -692,7 +692,7 @@ const BONUSES = [
     "payout": "Pagato in 5–15 giorni",
     "deposit": "Deposito + trade min. 21€",
     "expires": null,
-    "updated": "2026-11-17",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": true,
     "source": "https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/new-customer-incentive/simple-referral",
@@ -1045,7 +1045,7 @@ const BONUSES = [
     "payout": "Pagato in pochi giorni",
     "deposit": "1 spesa di qualsiasi importo",
     "expires": null,
-    "updated": "2026-11-17",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": true,
     "source": "https://www.bbva.it/persone/promozioni.html",
@@ -1075,15 +1075,15 @@ const BONUSES = [
       ]
     },
     "rules_ok": [
-      "Cumulabile con il <strong>cashback 4%</strong>: fino a 50€ complessivi, calcolato sui primi 210€ di acquisti di ogni mese per i primi 6 mesi dal primo acquisto. Il conto va sottoscritto entro l'<strong>11/12/2026</strong>.",
-      "Il conto è remunerato al <strong>4% lordo per i primi 6 mesi</strong> fino a 200.000€ (2,10% oltre), se lo sottoscrivi entro l'11/12/2026. Dopo, il tasso diventa variabile ogni trimestre ed è agganciato a quello BCE.",
+      "Cumulabile con il <strong>cashback 4,25%</strong>: fino a 35€ complessivi, calcolato sui primi 140€ di acquisti di ogni mese per i primi 6 mesi dal primo acquisto. Il conto va sottoscritto entro il <strong>27/01/2027</strong>.",
+      "Il conto è remunerato al <strong>4,25% lordo per i primi 6 mesi</strong> fino a 200.000€ (2,25% da 200.000€ a 1 milione), se lo sottoscrivi entro il 27/01/2027. Dopo, il tasso diventa variabile ogni trimestre ed è agganciato a quello BCE.",
       "Bonifici e operazioni gratuiti, PagoPA, CBILL, F24, bollo auto",
       "Se Apple Pay non si attiva subito, usa la carta manualmente la prima volta"
     ],
     "why": "La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni.",
     "pros": [
       "Nessun importo minimo di spesa",
-      "Cumulabile con il cashback 4%",
+      "Cumulabile con il cashback 4,25%",
       "Bonifici e F24 gratuiti"
     ],
     "faq": [
@@ -1335,13 +1335,13 @@ const BONUSES = [
     "badge": null,
     "payout": "Sul conto entro 72 ore",
     "deposit": "Spesa con carta oltre 10€",
-    "expires": "2026-11-30",
-    "updated": "2026-11-17",
+    "expires": "2026-12-31",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": true,
     "source": "https://www.myfin.bg/docs/en/referral.pdf",
     "seo_title": "Bonus MyFin 10€ (codice amico) — guida 2026 | GoatLink",
-    "summary": "Registrati su MyFin con il codice di un amico entro il <strong>30 novembre</strong>, verifica l'identità e paga con la carta virtuale un acquisto sopra i 10€. Ricevi 10€ sul conto entro 72 ore.",
+    "summary": "Registrati su MyFin con il codice di un amico entro il <strong>31 dicembre</strong>, verifica l'identità e paga con la carta virtuale un acquisto sopra i 10€. Ricevi 10€ sul conto entro 72 ore.",
     "code": null,
     "steps": [
       "Procurati il <strong>codice invito</strong>. Lo può dare solo chi ha già un conto MyFin: scrivici su WhatsApp e te lo passiamo in privato.",
@@ -1368,7 +1368,7 @@ const BONUSES = [
       ]
     },
     "rules_ok": [
-      "La campagna «Invite a Friend» è attiva dal <strong>01/11/2026 al 30/11/2026</strong>. Registrazione, verifica e acquisto vanno chiusi dentro queste date.",
+      "La campagna «Invite a Friend» è attiva dal <strong>01/12/2026 al 31/12/2026</strong>. Registrazione, verifica e acquisto vanno chiusi dentro queste date.",
       "L'acquisto non è una spesa persa: compri una cosa che ti serve o un buono che userai.",
       "I 10€ arrivano sul conto a tuo nome: li puoi spendere con la carta o trasferire su un altro conto.",
       "Anche chi ti invita riceve 10€. Te lo diciamo perché è giusto tu lo sappia: non cambia niente di quello che prendi tu."
@@ -1387,7 +1387,7 @@ const BONUSES = [
       },
       {
         "q": "Entro quando devo fare tutto?",
-        "a": "La campagna in corso va dal <strong>1° al 30 novembre 2026</strong>. Registrazione, verifica e acquisto vanno chiusi entro il 30."
+        "a": "La campagna in corso va dal <strong>1° al 31 dicembre 2026</strong>. Registrazione, verifica e acquisto vanno chiusi entro il 31."
       },
       {
         "q": "Posso usare il deposito su Trading 212 come spesa?",
