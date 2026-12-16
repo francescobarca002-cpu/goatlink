@@ -39,7 +39,7 @@ Nuovo contatto · Passaggi inviati · Attende accredito · Completato · Da ripr
 Ecco le promo attive oggi 👇
 • Revolut — 15€
 • BBVA — 10€
-• pump.fun — 10$–50$
+• pump.fun — 35$
 • Coinbase — 20€
 • Crédit Agricole — 50€
 • MyFin — 10€
@@ -144,11 +144,11 @@ Guida completa: https://www.goatlink.it/bbva.html
 Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va mai scritto.
 
 ```
-Ciao! 🐐 *pump.fun* (10$–50$), si fa così:
+Ciao! 🐐 *pump.fun* (35$), si fa così:
 
 1. Apri il link dal telefono e scarica l'app partendo da lì. Controlla che la pagina dica chi ti ha invitato.
 2. Crea l'account e applica subito il codice di invito, prima di comprare qualsiasi cosa.
-3. Tocca Deposita: vedi il tuo premio massimo (10$–50$) e se arriva a rate. Fai uno screenshot.
+3. Tocca Deposita: vedi il tuo premio massimo (oggi 35$) e se arriva a rate. Fai uno screenshot.
 
 👉 Link di invito: [LINK]
 

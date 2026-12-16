@@ -838,31 +838,31 @@ const BONUSES = [
   },
   {
     "slug": "pumpfun",
-    "capitale": 50,
+    "capitale": 40,
     "name": "pump.fun",
     "category": "Crypto",
     "logo": "logos/pumpfun.png",
     "emoji": "💊",
-    "amount": 50,
+    "amount": 35,
     "currency": "$",
-    "amountLabel": "10$–50$",
+    "amountLabel": "35$",
     "minutes": 15,
     "difficulty": "Medio",
     "badge": "Aggiornata",
     "payout": "A rate in 5 giorni o in un'unica volta",
     "deposit": "Acquisto pari al massimo mostrato in app",
     "expires": null,
-    "updated": "2026-11-17",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": false,
     "source": "https://pump.fun/docs/referral-rewards",
-    "seo_title": "Bonus pump.fun fino a 50$ (invito app) — guida 2026 | GoatLink",
-    "summary": "App per comprare e vendere memecoin su Solana. Iscriviti dal link di invito e fai il primo acquisto di crypto dentro l'app con Apple Pay o carta. pump.fun abbina il primo acquisto fino a un massimo personale, da 10$ a 50$, che vedi in app prima di pagare. In base all'offerta il bonus arriva a rate, con 5 giorni di trading entro 10, oppure in un'unica volta.",
+    "seo_title": "Bonus pump.fun 35$ (invito app) — guida 2026 | GoatLink",
+    "summary": "App per comprare e vendere memecoin su Solana. Iscriviti dal link di invito e fai il primo acquisto di crypto dentro l'app con Apple Pay o carta. pump.fun abbina il primo acquisto fino a un massimo che vedi in app prima di pagare: oggi dall'Italia è <strong>35$</strong>. In base all'offerta il bonus arriva a rate, con 5 giorni di trading entro 10, oppure in un'unica volta.",
     "code": null,
     "steps": [
       "Apri il <strong>link di invito dal telefono</strong> e scarica l'app pump.fun partendo da lì. Prima di creare l'account controlla che la pagina indichi chi ti ha invitato: senza invito il bonus non c'è.",
       "Crea l'account. Devi essere un <strong>utente nuovo</strong>. Applica il codice di invito <strong>subito</strong>: il regolamento dà <strong>24 ore</strong> dal primo utilizzo dell'app, e comunque va messo <strong>prima del primo acquisto</strong>.",
-      "Tocca <strong>Deposita</strong>: l'app ti mostra il <strong>tuo premio massimo</strong> (da 10$ a 50$, è personale) e se il bonus arriva <strong>a rate</strong> o <strong>in un'unica volta</strong>. Fai uno screenshot dell'offerta prima di pagare.",
+      "Tocca <strong>Deposita</strong>: l'app ti mostra il <strong>tuo premio massimo</strong> (oggi dall'Italia <strong>35$</strong>) e se il bonus arriva <strong>a rate</strong> o <strong>in un'unica volta</strong>. Fai uno screenshot dell'offerta prima di pagare.",
       "Compra crypto dentro l'app con <strong>Apple Pay o carta</strong> (fornitore integrato, es. MoonPay) per <strong>almeno l'importo massimo mostrato</strong>, più qualche dollaro per la commissione del pagamento. Comprare di più non aumenta il bonus; i trasferimenti da exchange o wallet esterni non valgono.",
       "<strong>Se il bonus è a rate:</strong> fai almeno una transazione (acquisto o vendita) <strong>dall'app mobile</strong> in <strong>5 giorni diversi</strong> entro 10 giorni dall'acquisto. I giorni non devono essere consecutivi; ogni giorno completato sblocca una rata e al quinto hai l'importo intero.",
       "<strong>Se il bonus è in un'unica volta:</strong> non servono i 5 giorni. pump.fun decide sull'accredito entro il termine mostrato in app (in genere un paio di giorni) e può fare controlli in più.",
@@ -872,7 +872,7 @@ const BONUSES = [
       "apri": [
         "Apri il <strong>link</strong> dal telefono e scarica l'app partendo da lì. Controlla che la pagina dica chi ti ha invitato.",
         "Crea l'account e applica subito il codice di invito, prima di comprare qualsiasi cosa.",
-        "Tocca <strong>Deposita</strong>: vedi il tuo premio massimo (10$–50$) e se arriva a rate. Fai uno screenshot."
+        "Tocca <strong>Deposita</strong>: vedi il tuo premio massimo (oggi 35$) e se arriva a rate. Fai uno screenshot."
       ],
       "poi": [
         "Compra in app con Apple Pay o carta almeno l'importo mostrato, più qualche dollaro di commissione.",
@@ -892,7 +892,7 @@ const BONUSES = [
       "Chi invita può ricevere lo <strong>stesso bonus</strong> dell'amico idoneo e in più guadagna a vita il <strong>37,5%</strong> delle commissioni di piattaforma pagate dai suoi invitati (boost 1,5x, il 4x è finito il 1° novembre), più una parte delle loro ricompense Callout."
     ],
     "rules_ko": [
-      "<strong>Importo e modalità sono personali.</strong> Dall'8 novembre 2026 il massimo (da 10$ a 50$) e il pagamento a rate o in un'unica volta li decide l'offerta in app, e pump.fun può cambiarli in qualsiasi momento.",
+      "<strong>Importo e modalità li decide pump.fun.</strong> Il massimo è fissato paese per paese: oggi dall'Italia è 35$. Se il bonus arriva a rate o in un'unica volta lo vedi nell'offerta in app, e pump.fun può cambiare entrambi in qualsiasi momento.",
       "<strong>Il solo deposito non basta.</strong> Con il bonus a rate, senza i 5 giorni di trading il match non arriva, e un giorno saltato è una rata persa.",
       "<strong>Le memecoin possono perdere il 20–30% in pochi minuti.</strong> Non tenere posizioni aperte: compra pochi dollari e rivendi subito, altrimenti il bonus se ne va in perdite.",
       "Su Solana i trade sulle memecoin finiscono spesso nel mirino dei bot: imposta una <strong>slippage bassa</strong> prima di confermare.",
@@ -908,7 +908,7 @@ const BONUSES = [
     "faq": [
       {
         "q": "Quanto vale il bonus pump.fun?",
-        "a": "Dipende da te: il massimo è personale, da 10$ a 50$, e lo vedi nella sezione Deposita prima del primo acquisto. pump.fun abbina il primo acquisto fino a quel massimo: se compri di più ricevi il massimo, se compri meno ricevi quanto hai comprato."
+        "a": "Oggi dall'Italia il massimo è <strong>35$</strong>: lo vedi nella sezione Deposita prima del primo acquisto. pump.fun abbina il primo acquisto fino a quel massimo: se compri di più ricevi il massimo, se compri meno ricevi quanto hai comprato."
       },
       {
         "q": "Il bonus arriva a rate o tutto insieme?",
@@ -939,15 +939,15 @@ const BONUSES = [
         "a": "Sì. Il rischio vero non sono le commissioni ma le memecoin, che possono crollare in pochi minuti. Per questo conviene usare importi piccoli e rivendere subito, senza tenere posizioni aperte."
       }
     ],
-    "why": "Fino a 50$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.",
+    "why": "35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.",
     "pros": [
-      "Match fino a 50$ sul primo acquisto",
+      "Match fino a 35$ sul primo acquisto",
       "A volte pagato in un'unica volta, senza i 5 giorni",
       "Commissioni sotto l'1% sulle monete grandi"
     ],
     "cons": [
       "Memecoin: si può perdere molto in pochi minuti",
-      "Importo personale, può essere sotto i 50$",
+      "Importo deciso da pump.fun, può cambiare",
       "Programma a budget, modificabile in ogni momento"
     ],
     "codice_box": false,

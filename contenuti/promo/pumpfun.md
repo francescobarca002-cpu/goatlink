@@ -1,4 +1,4 @@
-# pump.fun — 10$–50$
+# pump.fun — 35$
 
 > Generato da data.js il 16 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Crypto · Acquisto pari al massimo mostrato in app · paga: A rate in 5 giorni o in un'unica volta
@@ -13,16 +13,16 @@ Link da usare (contano i clienti per canale):
 
 **Formato:** registrazione schermo dell'app + testo a video. 30–45 secondi.
 
-- **Gancio (0–3 s), testo a video:** "pump.fun: 10$–50$ in 15 minuti. Ti faccio vedere come."
-- **Contesto (3–8 s):** "Fino a 50$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
+- **Gancio (0–3 s), testo a video:** "pump.fun: 35$ in 15 minuti. Ti faccio vedere come."
+- **Contesto (3–8 s):** "35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
 - **Passaggi (8–35 s)**, uno per schermata:
   1. Apri il link di invito dal telefono e scarica l'app pump.fun partendo da lì
   2. Crea l'account
-  3. Tocca Deposita: l'app ti mostra il tuo premio massimo (da 10$ a 50$, è…
+  3. Tocca Deposita: l'app ti mostra il tuo premio massimo (oggi dall'Italia 35$) e…
   4. Compra crypto dentro l'app con Apple Pay o carta (fornitore integrato, es
   5. Se il bonus è a rate: fai almeno una transazione (acquisto o vendita) dall'app…
   (gli altri 2 passaggi sono nella guida)
-- **Attenzione (35–40 s):** "Ti chiede di muovere 50€, che restano tuoi. Il premio: a rate in 5 giorni o in un'unica volta."
+- **Attenzione (35–40 s):** "Ti chiede di muovere 40€, che restano tuoi. Il premio: a rate in 5 giorni o in un'unica volta."
 - **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
 - **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
 
@@ -30,30 +30,30 @@ Link da usare (contano i clienti per canale):
 
 **Formato:** faccia in camera oppure testo su sfondo, tono da amico che ti avvisa. 25–35 secondi.
 
-- **Gancio (0–3 s):** "Il bonus pump.fun da 10$–50$ conviene davvero? Te lo dico in 30 secondi."
+- **Gancio (0–3 s):** "Il bonus pump.fun da 35$ conviene davvero? Te lo dico in 30 secondi."
 - **Cosa chiede (3–10 s):** "Acquisto pari al massimo mostrato in app. Ci metti circa 15 minuti."
 - **Pro (10–20 s):**
-  - ✅ Match fino a 50$ sul primo acquisto
+  - ✅ Match fino a 35$ sul primo acquisto
   - ✅ A volte pagato in un'unica volta, senza i 5 giorni
   - ✅ Commissioni sotto l'1% sulle monete grandi
 - **Contro (20–28 s):**
-  - ⚠️ devi muovere 50€ (restano tuoi)
+  - ⚠️ devi muovere 40€ (restano tuoi)
   - ⚠️ difficoltà: medio
-- **Verdetto (28–33 s):** "Fino a 50$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
+- **Verdetto (28–33 s):** "35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
 - **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
 ```
-pump.fun: 10$–50$ di bonus, 15 minuti da telefono.
+pump.fun: 35$ di bonus, 15 minuti da telefono.
 
 Cosa chiede: Acquisto pari al massimo mostrato in app.
 Quando paga: A rate in 5 giorni o in un'unica volta.
-Ti chiede di muovere 50€, che restano tuoi.
+Ti chiede di muovere 40€, che restano tuoi.
 Tempo: finché la promo resta attiva.
 
-Fino a 50$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
+35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
 
 👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
 
@@ -66,20 +66,20 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 ## Storie (3 schermate)
 
 1. **Sondaggio:** "Conosci il bonus pump.fun?" → Sì / No
-2. **Numeri:** "10$–50$ · 15 minuti · Acquisto pari al massimo mostrato in app · A rate in 5 giorni o in un'unica volta"
+2. **Numeri:** "35$ · 15 minuti · Acquisto pari al massimo mostrato in app · A rate in 5 giorni o in un'unica volta"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/pumpfun.html?utm_source=ig&utm_campaign=storia-pumpfun`
    Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
 ```
-*pump.fun — 10$–50$*
+*pump.fun — 35$*
 ⏱ 15 minuti · Medio
 📋 Acquisto pari al massimo mostrato in app
 💸 A rate in 5 giorni o in un'unica volta
 📅 Finché la promo resta attiva
 
-Fino a 50$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
+35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
 
 Guida completa 👉 https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202612
 Per il codice amico scrivici in privato.
@@ -96,11 +96,11 @@ Due risposte rapide: la prima quando ti chiedono il bonus, la seconda quando ris
 Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va mai scritto.
 
 ```
-Ciao! 🐐 *pump.fun* (10$–50$), si fa così:
+Ciao! 🐐 *pump.fun* (35$), si fa così:
 
 1. Apri il link dal telefono e scarica l'app partendo da lì. Controlla che la pagina dica chi ti ha invitato.
 2. Crea l'account e applica subito il codice di invito, prima di comprare qualsiasi cosa.
-3. Tocca Deposita: vedi il tuo premio massimo (10$–50$) e se arriva a rate. Fai uno screenshot.
+3. Tocca Deposita: vedi il tuo premio massimo (oggi 35$) e se arriva a rate. Fai uno screenshot.
 
 👉 Link di invito: [LINK]
 
