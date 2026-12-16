@@ -367,44 +367,44 @@ const BONUSES = [
     "minutes": 15,
     "difficulty": "Medio",
     "badge": "Nuova edizione",
-    "payout": "Accredito in conto nel 2027",
-    "deposit": "Stipendio, 2.500€ di carta o 5 ordini",
-    "expires": "2026-11-30",
-    "updated": "2026-11-17",
+    "payout": "Accredito in conto da fine aprile 2027",
+    "deposit": "Stipendio, 2.500€ di carta o 5 ordini da 500€ totali",
+    "expires": "2027-02-10",
+    "updated": "2026-12-16",
     "featured": false,
     "countInTotal": false,
     "source": "https://it.finecobank.com/invita-un-amico/",
-    "summary": "Rinnovata: apri il conto Fineco con il codice di un amico entro il <strong>30 novembre</strong> (promo prorogata) e sblocchi 50€ scegliendo una condizione su quattro. Hai tempo fino al 5 febbraio 2027 per completarla.",
+    "summary": "Tornata: apri il conto Fineco con il codice di un amico entro il <strong>10 febbraio 2027</strong> e sblocchi 50€ scegliendo una condizione su quattro. Hai tempo fino al <strong>15 aprile 2027</strong> per completarla.",
     "code": null,
     "steps": [
       "Procurati il <strong>Codice Amico</strong>. Lo può dare solo chi ha già un conto Fineco: se non conosci nessuno, scrivimi su WhatsApp e te lo passo in privato.",
       "Apri il conto su finecobank.com o dall’app e inserisci il codice <strong>nel campo dedicato durante la procedura</strong>. È l’unico momento in cui si può mettere: dopo non è più aggiungibile e il bonus non si recupera.",
-      "Completa la richiesta di apertura entro il <strong>30/11/2026</strong> e attiva i codici di accesso. Conta la data della richiesta, ma il conto deve arrivare ad aprirsi davvero.",
-      "Scegli <strong>una sola</strong> delle quattro strade e completala entro il <strong>05/02/2027</strong>: accredito di stipendio o pensione; almeno 5 ordini trading in acquisto o in vendita; carta di debito o credito richiesta e 2.500€ di pagamenti.",
-      "La quarta strada, se hai liquidità ferma: trasferimento di almeno <strong>20.000€ entro il 31/12/2026</strong>, mantenuti sul conto fino al 05/02/2027.",
-      "Dal <strong>23/02/2027</strong> la banca mette a disposizione in area riservata o in app l’integrazione contrattuale: <strong>firmala entro il 16/03/2027</strong>. Senza quella firma il bonus non viene pagato, ed è la finestra in cui si perde più spesso.",
+      "Completa la richiesta di apertura entro il <strong>10/02/2027</strong> e attiva i codici di accesso. Conta la data della richiesta, ma il conto deve arrivare ad aprirsi davvero.",
+      "Scegli <strong>una sola</strong> delle quattro strade e completala entro il <strong>15/04/2027</strong>: accredito di stipendio o pensione; almeno 5 ordini trading in acquisto o in vendita per <strong>almeno 500€ in totale</strong>; carta di debito o credito richiesta entro il 10/02/2027 e 2.500€ di pagamenti.",
+      "La quarta strada, se hai liquidità ferma: trasferimento di almeno <strong>20.000€ entro il 15/03/2027</strong>, mantenuti sul conto fino al 15/04/2027 (non da un altro conto Fineco).",
+      "Dal <strong>29/04/2027</strong> la banca mette a disposizione in area riservata o in app l’integrazione contrattuale: <strong>firmala entro il 20/05/2027</strong>. Senza quella firma il bonus non viene pagato, ed è la finestra in cui si perde più spesso.",
       "Ricevi i <strong>50€</strong> sul conto corrente, accreditati al netto della ritenuta del 26%."
     ],
     "corta": {
       "apri": [
-        "Apri il conto su finecobank.com o dall'app <strong>entro il 30/11/2026</strong>.",
+        "Apri il conto su finecobank.com o dall'app <strong>entro il 10/02/2027</strong>.",
         "Durante la procedura inserisci il codice amico nel campo dedicato: dopo non si può più.",
         "Attiva i codici di accesso quando arrivano."
       ],
       "poi": [
-        "Entro il 05/02/2027 completa <strong>una</strong> di queste strade: stipendio o pensione accreditati sul conto, 5 ordini di borsa, oppure 2.500€ di pagamenti con la carta.",
-        "Tra il 23/02 e il 16/03/2027 firma in app l'<strong>integrazione contrattuale</strong>: senza quella firma niente bonus.",
+        "Entro il 15/04/2027 completa <strong>una</strong> di queste strade: stipendio o pensione accreditati sul conto, 5 ordini di borsa per almeno 500€ in totale, oppure 2.500€ di pagamenti con la carta.",
+        "Tra il 29/04 e il 20/05/2027 firma in app l'<strong>integrazione contrattuale</strong>: senza quella firma niente bonus.",
         "I 50€ arrivano sul conto, meno la ritenuta del 26%."
       ],
       "perdi": [
         "non metti il codice durante l'apertura, o ci metti un codice promo trading al suo posto",
-        "salti la firma tra il 23/02 e il 16/03/2027",
+        "salti la firma tra il 29/04 e il 20/05/2027",
         "sei cliente Fineco o lo sei stato negli ultimi due anni"
       ]
     },
     "rules_ok": [
-      "L’iniziativa è «Invita un amico», valida dal <strong>16/10/2026 al 16/11/2026</strong>, prorogata fino al <strong>30/11/2026</strong>. Quella che conta è la data della richiesta di apertura del conto.",
-      "Basta <strong>una</strong> delle quattro condizioni e hai tempo fino al <strong>5 febbraio 2027</strong>: quasi quattro mesi, come nell'edizione di settembre. Le edizioni di inizio anno chiudevano in sei settimane.",
+      "L’iniziativa è «Invita un amico», valida dal <strong>10/12/2026 al 10/02/2027</strong>. Quella che conta è la data della richiesta di apertura del conto.",
+      "Basta <strong>una</strong> delle quattro condizioni e hai tempo fino al <strong>15 aprile 2027</strong>: più di due mesi anche se apri l'ultimo giorno utile.",
       "Anche io, che ti passo il codice, prendo 50€. Te lo dico perché è giusto che tu lo sappia: non cambia un centesimo di quello che prendi tu.",
       "Fino al compimento dei 30 anni: <strong>carta di debito a canone zero</strong>, azioni ed ETF Italia e Germania a 2,95€ per ordine, mercati USA a 3,95$, PAC in ETP senza costi applicati da Fineco e imposta di bollo gratuita sotto i 5.000€ di giacenza media.",
       "Fineco è una banca italiana: i depositi sono garantiti fino a 100.000€ dal <strong>FITD</strong>, il fondo interbancario italiano.",
@@ -413,36 +413,36 @@ const BONUSES = [
     "rules_ko": [
       "<strong>Codice non inserito, bonus perso.</strong> Va messo in fase di apertura e non è recuperabile dopo, nemmeno chiamando l’assistenza.",
       "Il campo del codice è <strong>uno solo</strong>: se ci metti un codice promozionale trading, di quelli che regalano ordini gratuiti, il codice amico non ci sta. Scegli prima quale dei due ti conviene.",
-      "Il bonus <strong>non è promesso né garantito</strong>: il regolamento lo definisce un riconoscimento discrezionale della banca dopo le sue verifiche. È scritto nero su bianco sulla pagina ufficiale.",
       "Sono esclusi i già intestatari o cointestatari di un conto Fineco, chi ha avuto un conto Fineco chiuso durante l’iniziativa o nei due anni prima, i titolari di un conto Under 18, i dipendenti e i consulenti finanziari Fineco con i loro cointestatari. Non vale nemmeno per chi apre come professionista, lavoratore autonomo o ditta individuale.",
-      "Per i 2.500€ di carta non contano i <strong>prelievi di contante</strong> né le operazioni poi stornate. Per i 5 ordini valgono azioni ed ETF su Borsa Italiana, azioni USA, tedesche, francesi e canadesi e le obbligazioni sui mercati MOT ed EuroTLX: fondi, PAC, CFD, futures, opzioni e warrant non contano.",
-      "La firma dell’integrazione contrattuale ha una finestra chiusa, <strong>dal 23/02/2027 al 16/03/2027</strong>: chi la salta perde tutto. Tieni il conto attivo e l’app sotto controllo in quelle settimane."
+      "Per i 2.500€ di carta non contano i <strong>prelievi di contante</strong> né le operazioni poi stornate. Per i 5 ordini serve un controvalore complessivo di <strong>almeno 500€</strong> e valgono azioni ed ETF su Borsa Italiana, azioni USA, tedesche, francesi e canadesi e le obbligazioni sui mercati MOT ed EuroTLX: fondi, PAC, CFD, futures, opzioni e warrant non contano.",
+      "La firma dell’integrazione contrattuale ha una finestra chiusa, <strong>dal 29/04/2027 al 20/05/2027</strong>: chi la salta perde tutto. Tieni il conto attivo e l’app sotto controllo in quelle settimane.",
+      "Chi invita prende al massimo <strong>20 bonus per anno solare</strong>, sommando tutte le edizioni dell’anno."
     ],
-    "seo_title": "Bonus Fineco 50€ Invita un amico (codice amico) — guida 2026 | GoatLink",
+    "seo_title": "Bonus Fineco 50€ Invita un amico (codice amico) — guida 2027 | GoatLink",
     "faq": [
       {
         "q": "Quanto vale il bonus Fineco oggi?",
-        "a": "50€ sul conto corrente per chi apre con un Codice Amico, più altri 50€ a chi il codice te lo ha passato. È l’iniziativa «Invita un amico», rinnovata il 16 ottobre 2026, subito dopo la chiusura dell’edizione di settembre."
+        "a": "50€ sul conto corrente per chi apre con un Codice Amico, più altri 50€ a chi il codice te lo ha passato. È l’iniziativa «Invita un amico», ripartita il 10 dicembre 2026 dopo la chiusura dell’edizione d’autunno."
       },
       {
         "q": "Entro quando devo aprire il conto?",
-        "a": "Entro il <strong>30 novembre 2026</strong>: la promo doveva chiudere il 16 novembre ed è stata prorogata. Le scadenze per completare la condizione restano le stesse (5 febbraio 2027)."
+        "a": "Entro il <strong>10 febbraio 2027</strong>. Per completare la condizione hai tempo fino al 15 aprile 2027."
       },
       {
         "q": "Cosa devo fare per sbloccare i 50€?",
-        "a": "Una cosa sola a scelta fra quattro, entro il <strong>5 febbraio 2027</strong>: accreditare stipendio o pensione, fare almeno 5 ordini trading in acquisto o vendita, oppure chiedere una carta di debito o credito e arrivare a 2.500€ di pagamenti. La quarta è trasferire almeno 20.000€ entro il 31/12/2026 e lasciarli lì fino al 5 febbraio."
+        "a": "Una cosa sola a scelta fra quattro, entro il <strong>15 aprile 2027</strong>: accreditare stipendio o pensione, fare almeno 5 ordini trading in acquisto o vendita per almeno 500€ in totale, oppure chiedere una carta di debito o credito entro il 10 febbraio e arrivare a 2.500€ di pagamenti. La quarta è trasferire almeno 20.000€ entro il 15/03/2027 e lasciarli lì fino al 15 aprile."
       },
       {
         "q": "Qual è la strada più economica se non ho lo stipendio?",
-        "a": "I 5 ordini. Fino ai 30 anni un ordine su azioni ed ETF Italia costa 2,95€: cinque ordini sono circa 15€ contro 50€ di bonus, e valgono anche le vendite, quindi puoi chiudere la posizione contando gli ordini di uscita. Stai però comprando strumenti veri: il rischio di mercato è tuo. La strada della carta chiede circa 700€ al mese di spesa, quindi conviene solo se quella spesa la facevi comunque."
+        "a": "I 5 ordini. Fino ai 30 anni un ordine su azioni ed ETF Italia costa 2,95€: cinque ordini sono circa 15€ contro 50€ di bonus. Da questa edizione i 5 ordini devono arrivare ad <strong>almeno 500€ in totale</strong>, ma valgono anche le vendite: per esempio compri 100€ di un ETF tre volte e vendi due volte. Stai però comprando strumenti veri: il rischio di mercato è tuo. La strada della carta chiede circa 600€ al mese di spesa, quindi conviene solo se quella spesa la facevi comunque."
       },
       {
         "q": "Quanto arriva davvero in conto?",
-        "a": "Il programma dice 50€ ed è quello che pubblichiamo. Sul bonus la banca applica la ritenuta del 26% prevista dall’art. 26 c. 2 del DPR 600/73, e il regolamento di questa edizione lo conferma: l’accredito arriva al netto."
+        "a": "Il programma dice 50€ ed è quello che pubblico. Sul bonus la banca applica la ritenuta del 26% prevista dall’art. 26 c. 2 del DPR 600/73, e il regolamento di questa edizione lo conferma: l’accredito arriva al netto."
       },
       {
         "q": "Quando arrivano i soldi?",
-        "a": "Nel 2027, e non in automatico. Dopo che hai completato la condizione, la banca mette a disposizione in area riservata un’integrazione contrattuale da firmare: solo dopo quella firma accredita il bonus. La finestra per firmare va dal <strong>23 febbraio al 16 marzo 2027</strong>: chi non firma entro il 16 marzo perde il bonus."
+        "a": "Nel 2027, e non in automatico. Dopo che hai completato la condizione, la banca mette a disposizione in area riservata un’integrazione contrattuale da firmare: solo dopo quella firma accredita il bonus. La finestra per firmare va dal <strong>29 aprile al 20 maggio 2027</strong>: chi non firma entro il 20 maggio perde il bonus."
       },
       {
         "q": "Dove trovo un Codice Amico?",
@@ -461,10 +461,10 @@ const BONUSES = [
         "a": "Sì, fino a 100.000€ dal Fondo Interbancario di Tutela dei Depositi. Fineco è una banca italiana vigilata direttamente dalla BCE, quindi qui la garanzia è quella italiana e non un fondo estero."
       }
     ],
-    "why": "È l’unica promo del catalogo che ti lascia scegliere come sbloccarla, e ti dà quasi quattro mesi per farlo invece delle solite sei settimane. In cambio chiede pazienza: l’accredito arriva nel 2027 e va confermato con una firma.",
+    "why": "È l’unica promo del catalogo che ti lascia scegliere come sbloccarla, e ti dà tempo fino a metà aprile per farlo. In cambio chiede pazienza: l’accredito arriva a fine aprile 2027 e va confermato con una firma.",
     "pros": [
       "Quattro strade, ne basta una",
-      "Tempo fino al 5 febbraio 2027",
+      "Tempo fino al 15 aprile 2027",
       "Zero capitale immobilizzato",
       "Banca italiana, garanzia FITD",
       "Under 30: carta e bollo gratis"

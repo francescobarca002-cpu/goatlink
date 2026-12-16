@@ -47,6 +47,7 @@ Ecco le promo attive oggi 👇
 • MyFin — 10€
 • Buddybank — 50€
 • ING — 50€
+• Fineco — 50€
 
 Dimmi quale ti interessa e ti mando i passaggi.
 Le prime della lista sono quelle che pagano prima.
@@ -100,7 +101,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 23 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 25 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -368,4 +369,38 @@ Perfetto! 🙌 Ultimi passi per *ING*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/ing.html
+```
+
+### `/fineco` — Fineco: apertura (1° messaggio)
+
+Sostituisci [CODICE] con il tuo codice amico **solo dentro l'app**: qui non va mai scritto.
+
+```
+Ciao! 🐐 *Fineco* (50€), si fa così:
+
+1. Apri il conto su finecobank.com o dall'app entro il 10/02/2027.
+2. Durante la procedura inserisci il codice amico nel campo dedicato: dopo non si può più.
+3. Attiva i codici di accesso quando arrivano.
+
+👉 Codice amico: [CODICE]
+
+Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
+```
+
+### `/fineco2` — Fineco: dopo l'apertura (quando risponde FATTO)
+
+```
+Perfetto! 🙌 Ultimi passi per *Fineco*:
+
+4. Entro il 15/04/2027 completa una di queste strade: stipendio o pensione accreditati sul conto, 5 ordini di borsa per almeno 500€ in totale, oppure 2.500€ di pagamenti con la carta.
+5. Tra il 29/04 e il 20/05/2027 firma in app l'integrazione contrattuale: senza quella firma niente bonus.
+6. I 50€ arrivano sul conto, meno la ritenuta del 26%.
+
+❌ Lo perdi se:
+• non metti il codice durante l'apertura, o ci metti un codice promo trading al suo posto
+• salti la firma tra il 29/04 e il 20/05/2027
+• sei cliente Fineco o lo sei stato negli ultimi due anni
+
+Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
+Guida completa: https://www.goatlink.it/fineco.html
 ```

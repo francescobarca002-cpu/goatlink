@@ -4,45 +4,63 @@
 
 ## Mercoledì 16 dicembre 2026
 - **🆕 Nuova promo: MyFin 10€** — Reel 1 (Tutorial) + post canale + aggiungi le risposte rapide /myfin e /myfin2 in WhatsApp Business. → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: pump.fun** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
+- **🆕 Nuova promo: Fineco 50€** — Reel 1 (Tutorial) + post canale + aggiungi le risposte rapide /fineco e /fineco2 in WhatsApp Business. → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
+- **🎬 Contenuto del giorno: ING** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit ing](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/ing.md)
 
 ---
 
-### pump.fun — Reel 2 — Conviene davvero?
+### ING — Reel 1 — Tutorial
 
-**Formato:** faccia in camera oppure testo su sfondo, tono da amico che ti avvisa. 25–35 secondi.
+**Formato:** registrazione schermo dell'app + testo a video. 30–45 secondi.
 
-- **Gancio (0–3 s):** "Il bonus pump.fun da 35$ conviene davvero? Te lo dico in 30 secondi."
-- **Cosa chiede (3–10 s):** "Acquisto pari al massimo mostrato in app. Ci metti circa 15 minuti."
-- **Pro (10–20 s):**
-  - ✅ Match fino a 35$ sul primo acquisto
-  - ✅ A volte pagato in un'unica volta, senza i 5 giorni
-  - ✅ Commissioni sotto l'1% sulle monete grandi
-- **Contro (20–28 s):**
-  - ⚠️ devi muovere 40€ (restano tuoi)
-  - ⚠️ difficoltà: medio
-- **Verdetto (28–33 s):** "35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
-- **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
+- **Gancio (0–3 s), testo a video:** "ING: 50€ in 15 minuti. Ti faccio vedere come."
+- **Contesto (3–8 s):** "Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli."
+- **Passaggi (8–35 s)**, uno per schermata:
+  1. Apri il Conto Corrente Arancio Più dal sito ing.it o dall'app ING entro il…
+  2. Prima di confermare, verifica che il codice amico risulti già inserito nel…
+  3. Nella stessa richiesta chiedi la Carta di Debito Mastercard (oppure la Carta…
+  4. Completa la verifica identità
+  5. Attiva il conto e portaci sopra la somma che ti serve per la spesa, con un…
+  (gli altri 2 passaggi sono nella guida)
+- **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: cashback entro il 31/03/2027."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
 - **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 **Caption**
 
 ```
-pump.fun: 35$ di bonus, 15 minuti da telefono.
+ING: 50€ di bonus, 15 minuti da telefono.
 
-Cosa chiede: Acquisto pari al massimo mostrato in app.
-Quando paga: A rate in 5 giorni o in un'unica volta.
-Ti chiede di muovere 40€, che restano tuoi.
-Tempo: finché la promo resta attiva.
+Cosa chiede: Conto + carta, spesa 150€.
+Quando paga: Cashback entro il 31/03/2027.
+Non devi lasciare soldi fermi.
+Tempo: entro il 20 dicembre.
 
-35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
+Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli.
 
 👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
 Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
-#bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #pumpfun
+#bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #ing
+```
+
+### Fineco — post per il canale
+
+```
+*Fineco — 50€*
+⏱ 15 minuti · Medio
+📋 Stipendio, 2.500€ di carta o 5 ordini da 500€ totali
+💸 Accredito in conto da fine aprile 2027
+📅 Entro il 10 febbraio
+
+È l’unica promo del catalogo che ti lascia scegliere come sbloccarla, e ti dà tempo fino a metà aprile per farlo. In cambio chiede pazienza: l’accredito arriva a fine aprile 2027 e va confermato con una firma.
+
+Guida completa 👉 https://www.goatlink.it/fineco.html?utm_source=canale&utm_campaign=fineco-202612
+Per il codice amico scrivimi in privato.
+
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ### MyFin — post per il canale

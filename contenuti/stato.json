@@ -5,15 +5,17 @@
   "buddybank",
   "coinbase",
   "creditagricole",
+  "fineco",
   "ing",
   "myfin",
   "pumpfun",
   "revolut"
  ],
  "nuove": [
+  "fineco",
   "myfin"
  ],
  "finite": [],
- "scelta": "pumpfun",
+ "scelta": "ing",
  "scelta_ieri": null
 }
