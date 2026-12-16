@@ -22,8 +22,8 @@ Link da usare (contano i clienti per canale):
   4. Fai un acquisto da almeno 21€ entro 90 giorni dalla verifica dell'identità,…
   5. Ricevi il bonus entro 5–15 giorni
 - **Attenzione (35–40 s):** "Ti chiede di muovere 21€, che restano tuoi. Il premio: pagato in 5–15 giorni."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -40,7 +40,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ difficoltà: medio
 - **Verdetto (28–33 s):** "L'ingresso più pulito al mondo crypto: depositi 21€, compri, e quei 21€ restano tuoi."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -54,9 +54,9 @@ Tempo: finché la promo resta attiva.
 
 L'ingresso più pulito al mondo crypto: depositi 21€, compri, e quei 21€ restano tuoi.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #coinbase
@@ -67,7 +67,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus Coinbase?" → Sì / No
 2. **Numeri:** "20€ · 15 minuti · Deposito + trade min. 21€ · Pagato in 5–15 giorni"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/coinbase.html?utm_source=ig&utm_campaign=storia-coinbase`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -81,9 +81,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 L'ingresso più pulito al mondo crypto: depositi 21€, compri, e quei 21€ restano tuoi.
 
 Guida completa 👉 https://www.goatlink.it/coinbase.html?utm_source=canale&utm_campaign=coinbase-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi
@@ -97,7 +97,7 @@ Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va m
 ```
 Ciao! 🐐 *Coinbase* (20€), si fa così:
 
-1. Iscriviti dal link che ti mandiamo. Un solo account a persona.
+1. Iscriviti dal link che ti mando. Un solo account a persona.
 2. Completa la verifica dell'identità.
 
 👉 Link di invito: [LINK]

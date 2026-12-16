@@ -23,8 +23,8 @@ Link da usare (contano i clienti per canale):
   5. Fai almeno 1 transazione con la carta, di qualsiasi importo, entro 60 giorni…
   (gli altri 1 passaggi sono nella guida)
 - **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: buono Regalo Amazon.it."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -41,7 +41,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ scade il 12 gennaio
 - **Verdetto (28–33 s):** "Basta una transazione con la carta Visa, di qualsiasi importo, e il buono arriva senza fare altro."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -55,9 +55,9 @@ Tempo: entro il 12 gennaio.
 
 Basta una transazione con la carta Visa, di qualsiasi importo, e il buono arriva senza fare altro.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #creditagricole
@@ -68,7 +68,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus Crédit Agricole?" → Sì / No
 2. **Numeri:** "50€ · 15 minuti · 1 transazione + carta Visa · Buono Regalo Amazon.it"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/creditagricole.html?utm_source=ig&utm_campaign=storia-creditagricole`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -82,9 +82,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 Basta una transazione con la carta Visa, di qualsiasi importo, e il buono arriva senza fare altro.
 
 Guida completa 👉 https://www.goatlink.it/creditagricole.html?utm_source=canale&utm_campaign=creditagricole-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi

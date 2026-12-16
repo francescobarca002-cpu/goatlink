@@ -23,8 +23,8 @@ Link da usare (contano i clienti per canale):
   5. Se Apple Pay non si attiva subito, usa la carta manualmente la prima volta
   (gli altri 1 passaggi sono nella guida)
 - **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: pagato in pochi giorni."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -40,7 +40,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ leggi bene i passaggi: un errore e il premio salta
 - **Verdetto (28–33 s):** "La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -54,9 +54,9 @@ Tempo: finché la promo resta attiva.
 
 La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #bbva
@@ -67,7 +67,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus BBVA?" → Sì / No
 2. **Numeri:** "10€ · 10 minuti · 1 spesa di qualsiasi importo · Pagato in pochi giorni"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/bbva.html?utm_source=ig&utm_campaign=storia-bbva`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -81,9 +81,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 La più facile del sito: una spesa qualsiasi, senza soglie, e il bonus arriva in pochi giorni.
 
 Guida completa 👉 https://www.goatlink.it/bbva.html?utm_source=canale&utm_campaign=bbva-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi

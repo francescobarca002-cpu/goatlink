@@ -11,7 +11,7 @@
   if (!main) return;
   var box = document.createElement("div");
   box.className = "g-expired";
-  box.textContent = "⏰ Questa promo è terminata. Scrivici su WhatsApp per essere avvisato se torna.";
+  box.textContent = "⏰ Questa promo è terminata. Scrivimi su WhatsApp e ti avviso io se torna.";
   main.insertBefore(box, main.firstChild);
   var tag = document.querySelector(".g-meta .exp");
   if (tag) {

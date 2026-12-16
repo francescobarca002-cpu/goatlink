@@ -291,7 +291,7 @@ const BONUSES = [
       "La carta di debito arriva subito in versione <strong>digitale</strong>: la carichi su Apple Pay o Google Pay e inizi a spendere mentre aspetti quella fisica.",
       "Canone 5€ al mese, azzerato con accredito dello stipendio o della pensione, con entrate da almeno 1.000€ al mese o <strong>se hai meno di 30 anni</strong>.",
       "Bonifici SEPA anche istantanei, F24, MAV, RAV, CBILL e pagoPA a costo zero.",
-      "Anche chi ti passa il codice riceve 50€, fino a 10 amici. Te lo diciamo perché è giusto tu lo sappia: non cambia niente di quello che prendi tu.",
+      "Anche io, che ti passo il codice, ricevo 50€ (fino a 10 amici). Te lo dico perché è giusto che tu lo sappia: non cambia niente di quello che prendi tu.",
       "I depositi sono garantiti fino a 100.000€ dal sistema olandese di garanzia, non dal FITD italiano: stessa copertura, fondo diverso."
     ],
     "rules_ko": [
@@ -377,7 +377,7 @@ const BONUSES = [
     "summary": "Rinnovata: apri il conto Fineco con il codice di un amico entro il <strong>30 novembre</strong> (promo prorogata) e sblocchi 50€ scegliendo una condizione su quattro. Hai tempo fino al 5 febbraio 2027 per completarla.",
     "code": null,
     "steps": [
-      "Procurati il <strong>Codice Amico</strong>. Lo può dare solo chi ha già un conto Fineco: se non conosci nessuno, scrivici su WhatsApp e te lo passiamo in privato.",
+      "Procurati il <strong>Codice Amico</strong>. Lo può dare solo chi ha già un conto Fineco: se non conosci nessuno, scrivimi su WhatsApp e te lo passo in privato.",
       "Apri il conto su finecobank.com o dall’app e inserisci il codice <strong>nel campo dedicato durante la procedura</strong>. È l’unico momento in cui si può mettere: dopo non è più aggiungibile e il bonus non si recupera.",
       "Completa la richiesta di apertura entro il <strong>30/11/2026</strong> e attiva i codici di accesso. Conta la data della richiesta, ma il conto deve arrivare ad aprirsi davvero.",
       "Scegli <strong>una sola</strong> delle quattro strade e completala entro il <strong>05/02/2027</strong>: accredito di stipendio o pensione; almeno 5 ordini trading in acquisto o in vendita; carta di debito o credito richiesta e 2.500€ di pagamenti.",
@@ -405,7 +405,7 @@ const BONUSES = [
     "rules_ok": [
       "L’iniziativa è «Invita un amico», valida dal <strong>16/10/2026 al 16/11/2026</strong>, prorogata fino al <strong>30/11/2026</strong>. Quella che conta è la data della richiesta di apertura del conto.",
       "Basta <strong>una</strong> delle quattro condizioni e hai tempo fino al <strong>5 febbraio 2027</strong>: quasi quattro mesi, come nell'edizione di settembre. Le edizioni di inizio anno chiudevano in sei settimane.",
-      "Anche chi ti passa il codice prende 50€. Te lo diciamo perché è giusto tu lo sappia: non cambia un centesimo di quello che prendi tu.",
+      "Anche io, che ti passo il codice, prendo 50€. Te lo dico perché è giusto che tu lo sappia: non cambia un centesimo di quello che prendi tu.",
       "Fino al compimento dei 30 anni: <strong>carta di debito a canone zero</strong>, azioni ed ETF Italia e Germania a 2,95€ per ordine, mercati USA a 3,95$, PAC in ETP senza costi applicati da Fineco e imposta di bollo gratuita sotto i 5.000€ di giacenza media.",
       "Fineco è una banca italiana: i depositi sono garantiti fino a 100.000€ dal <strong>FITD</strong>, il fondo interbancario italiano.",
       "Il regime fiscale è amministrato: sul trading la banca calcola, dichiara e versa le imposte al posto tuo."
@@ -446,7 +446,7 @@ const BONUSES = [
       },
       {
         "q": "Dove trovo un Codice Amico?",
-        "a": "Te lo dà una persona che ha già il conto Fineco, dalla sua area riservata. Sul sito non ne pubblichiamo nessuno: scrivici su WhatsApp e te lo passiamo in privato."
+        "a": "Te lo dà una persona che ha già il conto Fineco, dalla sua area riservata. Sul sito non ne pubblico nessuno: scrivimi su WhatsApp e te lo passo in privato."
       },
       {
         "q": "Posso usare il codice amico insieme a un codice promozionale trading?",
@@ -707,7 +707,7 @@ const BONUSES = [
     ],
     "corta": {
       "apri": [
-        "Iscriviti dal <strong>link</strong> che ti mandiamo. Un solo account a persona.",
+        "Iscriviti dal <strong>link</strong> che ti mando. Un solo account a persona.",
         "Completa la verifica dell'identità."
       ],
       "poi": [
@@ -886,7 +886,7 @@ const BONUSES = [
       ]
     },
     "rules_ok": [
-      "Dall'Italia funziona: app, acquisto con Apple Pay e riquadro della promo li abbiamo provati noi.",
+      "Dall'Italia funziona: app, acquisto con Apple Pay e riquadro della promo li ho provati io.",
       "Commissioni ufficiali: <strong>0,40%</strong> di piattaforma per chi si iscrive con un invito (0,45% senza), più quella del pool: <strong>1,25%</strong> sulle monete ancora in bonding curve, da 1,25% a <strong>0,30%</strong> su quelle già passate su PumpSwap, in base alla capitalizzazione.",
       "Sulle monete più grandi paghi quindi circa lo <strong>0,70% a operazione</strong>: con pochi dollari al giorno sono centesimi.",
       "Chi invita può ricevere lo <strong>stesso bonus</strong> dell'amico idoneo e in più guadagna a vita il <strong>37,5%</strong> delle commissioni di piattaforma pagate dai suoi invitati (boost 1,5x, il 4x è finito il 1° novembre), più una parte delle loro ricompense Callout."
@@ -988,7 +988,7 @@ const BONUSES = [
     ],
     "corta": {
       "apri": [
-        "Registrati dal <strong>link</strong> che ti mandiamo e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.",
+        "Registrati dal <strong>link</strong> che ti mando e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.",
         "Completa la verifica con documento e selfie.",
         "Ordina la carta Standard gratuita e attivala quando arriva."
       ],
@@ -1195,7 +1195,7 @@ const BONUSES = [
       "La richiesta di apertura va fatta entro il <strong>30/09</strong>, ma la conferma della banca che il Piano è attivo può arrivare dopo, purché entro il <strong>15/10</strong>: non ridurti all'ultimo giorno, perché quel passaggio non dipende da te.",
       "Fino ai 35 anni isyPrime è a canone zero con imposta di bollo pagata dalla banca.",
       "Anche chi invita riceve 7.600 isyToken per ogni amico valido, fino a 100 amici.",
-      "Il codice amico te lo diamo su WhatsApp: scrivici e te lo passiamo."
+      "Il codice amico te lo passo io su WhatsApp: scrivimi."
     ],
     "why": "Non chiede né deposito né spesa minima: apri il Piano, metti il codice, prendi i token.",
     "pros": [
@@ -1227,8 +1227,8 @@ const BONUSES = [
         "html": "<p class=\"g-verdict-txt\">isybank, la banca digitale del gruppo Intesa Sanpaolo, premia i nuovi clienti tramite <strong>isyToken Collection</strong>: un'operazione a premi in cui accumuli punti (gli <strong>isyToken</strong>) da riscattare a catalogo. Aprendo un nuovo Piano col codice amico ottieni <strong>7.600 isyToken</strong>. Dal catalogo ufficiale isyReward, 7.600 isyToken valgono una <strong>gift card da 30€ a scelta</strong>: Amazon, Tezenis, Q8 carburante, Calzedonia, Intimissimi, UCI Cinemas e altre. Non si tratta quindi di 30€ in contanti, ma di un premio del valore di 30€ che scegli tu dal catalogo. Anche tu, una volta dentro, puoi invitare altri e ricevere 7.600 isyToken per ogni amico valido, fino a 100 amici.</p>"
       }
     ],
-    "cta": "Ricevi il codice amico su WhatsApp →",
-    "cta_nota": "Il premio è erogato direttamente da isybank tramite isyToken Collection. GoatLink non chiede alcun pagamento."
+    "cta": "Scrivimi su WhatsApp: ti passo il codice →",
+    "cta_nota": "Ti risponde una persona vera, non un bot. Il premio te lo dà isybank tramite isyToken Collection; io non ti chiedo niente."
   },
   {
     "slug": "trading212",
@@ -1253,7 +1253,7 @@ const BONUSES = [
     "summary": "È tornata: apri un conto Invest dal link di un amico entro il <strong>3 novembre</strong>, verifica l'identità e deposita entro 10 giorni. Ricevi un'azione scelta a caso che vale da 8€ a 100€.",
     "code": null,
     "steps": [
-      "Procurati il <strong>link di invito</strong>. Lo può dare solo chi ha già un conto Trading 212 Invest: scrivici su WhatsApp e te lo passiamo in privato.",
+      "Procurati il <strong>link di invito</strong>. Lo può dare solo chi ha già un conto Trading 212 Invest: scrivimi su WhatsApp e te lo passo in privato.",
       "Registrati dal link e apri il <strong>conto Invest</strong>: è l'<strong>unico conto valido</strong> per il bonus. Con il conto CFD o altri tipi di conto l'azione non arriva.",
       "Completa la <strong>verifica dell'identità</strong>.",
       "Deposita almeno <strong>10€ entro 10 giorni</strong> dalla creazione del conto.",
@@ -1265,7 +1265,7 @@ const BONUSES = [
       "L'azione è gratis: il suo valore può salire o scendere, ma riscattarla non ti fa perdere niente.",
       "Il deposito resta tuo. Il blocco di 30 giorni riguarda solo il valore dell'azione premio.",
       "Se ti sei registrato senza passare dal link, puoi ancora partecipare inserendo l'ID di invito dal menu dei codici promozionali, subito dopo l'apertura del conto.",
-      "Anche chi ti invita riceve un'azione, fino a 5 per campagna. Te lo diciamo perché è giusto tu lo sappia: non cambia niente di quello che prendi tu."
+      "Anche io, che ti invito, ricevo un'azione (fino a 5 per campagna). Te lo dico perché è giusto che tu lo sappia: non cambia niente di quello che prendi tu."
     ],
     "rules_ko": [
       "<strong>Solo nuovi clienti.</strong> Se hai già avuto un conto Invest su Trading 212 non partecipi.",
@@ -1304,7 +1304,7 @@ const BONUSES = [
       },
       {
         "q": "Dove trovo un link di invito?",
-        "a": "Te lo dà una persona che ha già un conto Trading 212 Invest. Sul sito non ne pubblichiamo nessuno: scrivici su WhatsApp e te lo passiamo in privato."
+        "a": "Te lo dà una persona che ha già un conto Trading 212 Invest. Sul sito non ne pubblico nessuno: scrivimi su WhatsApp e te lo passo in privato."
       },
       {
         "q": "Perché la promo a volte sparisce?",
@@ -1344,7 +1344,7 @@ const BONUSES = [
     "summary": "Registrati su MyFin con il codice di un amico entro il <strong>31 dicembre</strong>, verifica l'identità e paga con la carta virtuale un acquisto sopra i 10€. Ricevi 10€ sul conto entro 72 ore.",
     "code": null,
     "steps": [
-      "Procurati il <strong>codice invito</strong>. Lo può dare solo chi ha già un conto MyFin: scrivici su WhatsApp e te lo passiamo in privato.",
+      "Procurati il <strong>codice invito</strong>. Lo può dare solo chi ha già un conto MyFin: scrivimi su WhatsApp e te lo passo in privato.",
       "Scarica l'app MyFin e registrati inserendo il <strong>codice</strong>. Il piano Standard è gratuito e per il bonus basta.",
       "Completa la <strong>verifica dell'identità</strong> con un documento. Può richiedere qualche ora e non arriva sempre una notifica: se riesci a caricare il conto, la verifica è passata.",
       "Crea la <strong>carta virtuale</strong>, gratuita, e carica sul conto almeno <strong>11€</strong> da un altro conto tuo.",
@@ -1371,7 +1371,7 @@ const BONUSES = [
       "La campagna «Invite a Friend» è attiva dal <strong>01/12/2026 al 31/12/2026</strong>. Registrazione, verifica e acquisto vanno chiusi dentro queste date.",
       "L'acquisto non è una spesa persa: compri una cosa che ti serve o un buono che userai.",
       "I 10€ arrivano sul conto a tuo nome: li puoi spendere con la carta o trasferire su un altro conto.",
-      "Anche chi ti invita riceve 10€. Te lo diciamo perché è giusto tu lo sappia: non cambia niente di quello che prendi tu."
+      "Anche io, che ti invito, ricevo 10€. Te lo dico perché è giusto che tu lo sappia: non cambia niente di quello che prendi tu."
     ],
     "rules_ko": [
       "<strong>Solo il primo profilo.</strong> Il bonus spetta una volta sola, sul primo profilo registrato e verificato.",
@@ -1403,7 +1403,7 @@ const BONUSES = [
       },
       {
         "q": "Dove trovo un codice invito?",
-        "a": "Te lo dà una persona che ha già un conto MyFin. Sul sito non ne pubblichiamo nessuno: scrivici su WhatsApp e te lo passiamo in privato."
+        "a": "Te lo dà una persona che ha già un conto MyFin. Sul sito non ne pubblico nessuno: scrivimi su WhatsApp e te lo passo in privato."
       },
       {
         "q": "Perché la promo a volte sparisce?",
@@ -1417,7 +1417,7 @@ const BONUSES = [
       "Bonus in 72 ore",
       "Nessun deposito da immobilizzare"
     ],
-    "cta": "Ricevi il codice ufficiale su WhatsApp →"
+    "cta": "Scrivimi su WhatsApp: ti passo il codice →"
   }
 ];
 

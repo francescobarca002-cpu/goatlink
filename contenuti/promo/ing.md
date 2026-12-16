@@ -23,8 +23,8 @@ Link da usare (contano i clienti per canale):
   5. Attiva il conto e portaci sopra la somma che ti serve per la spesa, con un…
   (gli altri 2 passaggi sono nella guida)
 - **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: cashback entro il 31/03/2027."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -41,7 +41,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ scade il 20 dicembre
 - **Verdetto (28–33 s):** "Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -55,9 +55,9 @@ Tempo: entro il 20 dicembre.
 
 Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #ing
@@ -68,7 +68,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus ING?" → Sì / No
 2. **Numeri:** "50€ · 15 minuti · Conto + carta, spesa 150€ · Cashback entro il 31/03/2027"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/ing.html?utm_source=ig&utm_campaign=storia-ing`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -82,9 +82,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 Non chiede di lasciare fermo un euro: i 150€ di spesa restano tuoi, cambia solo la carta con cui li paghi, e hai quasi quattro mesi per farli.
 
 Guida completa 👉 https://www.goatlink.it/ing.html?utm_source=canale&utm_campaign=ing-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi

@@ -23,8 +23,8 @@ Link da usare (contano i clienti per canale):
   5. Fai almeno 3 spese da 5€ ciascuna entro 30 giorni
   (gli altri 2 passaggi sono nella guida)
 - **Attenzione (35–40 s):** "Non devi lasciare soldi fermi. Il premio: pagato in 2 giorni."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -40,7 +40,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ leggi bene i passaggi: un errore e il premio salta
 - **Verdetto (28–33 s):** "Tre spese da 5€ e hai finito. Controlla l'offerta sulla pagina che si apre: Revolut cambia campagna spesso."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -54,9 +54,9 @@ Tempo: finché la promo resta attiva.
 
 Tre spese da 5€ e hai finito. Controlla l'offerta sulla pagina che si apre: Revolut cambia campagna spesso.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #revolut
@@ -67,7 +67,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus Revolut?" → Sì / No
 2. **Numeri:** "15€ · 10 minuti · 3 spese da 5€ · Pagato in 2 giorni"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/revolut.html?utm_source=ig&utm_campaign=storia-revolut`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -81,9 +81,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 Tre spese da 5€ e hai finito. Controlla l'offerta sulla pagina che si apre: Revolut cambia campagna spesso.
 
 Guida completa 👉 https://www.goatlink.it/revolut.html?utm_source=canale&utm_campaign=revolut-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi
@@ -97,7 +97,7 @@ Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va m
 ```
 Ciao! 🐐 *Revolut* (15€), si fa così:
 
-1. Registrati dal link che ti mandiamo e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.
+1. Registrati dal link che ti mando e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.
 2. Completa la verifica con documento e selfie.
 3. Ordina la carta Standard gratuita e attivala quando arriva.
 

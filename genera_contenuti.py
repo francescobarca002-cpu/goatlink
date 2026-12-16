@@ -42,9 +42,9 @@ REPO = "https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti"
 def kit_link(slug):
     """Link cliccabile al kit della promo (funziona anche nella issue e da telefono)."""
     return f"[kit {slug}]({REPO}/promo/{slug}.md)"
-TRASPARENZA = ("Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, "
-               "e chi lo condivide può ricevere il premio previsto per chi invita.")
-TRASPARENZA_BREVE = "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+TRASPARENZA = ("Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito "
+               "la banca dà un bonus anche a me; il tuo non cambia.")
+TRASPARENZA_BREVE = "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 HASHTAG = "#bonusconto #contocorrente #risparmio #finanzapersonale #goatlink"
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
 
@@ -135,7 +135,7 @@ def reel_tutorial(b, oggi):
 - **Passaggi (8–35 s)**, uno per schermata:
 {corpo}{extra}
 - **Attenzione (35–40 s):** "{capitale_frase(b)}. Il premio: {minuscola(b["payout"])}."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
 - **Testo fisso in basso:** "{TRASPARENZA_BREVE}\""""
 
 
@@ -178,7 +178,7 @@ Tempo: {scadenza_frase(b)}.
 
 {b['why']}
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
 {TRASPARENZA}
 I prodotti finanziari comportano rischi: questa non è consulenza.
@@ -206,7 +206,7 @@ def post_canale(b, oggi):
 {b['why']}
 
 Guida completa 👉 {link(b, 'canale', None, oggi)}
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
 _{TRASPARENZA_BREVE}_"""
 
@@ -221,8 +221,8 @@ def invito(b):
 
 def risposta_whatsapp(b, oggi):
     etichetta, segnaposto = invito(b)
-    # in chat il codice/link è già nel messaggio: via il passaggio "scrivici su WhatsApp"
-    p = [s for s in passi(b) if "scrivici su whatsapp" not in s.lower()]
+    # in chat il codice/link è già nel messaggio: via il passaggio "scrivimi su WhatsApp"
+    p = [s for s in passi(b) if "scrivimi su whatsapp" not in s.lower() and "scrivici su whatsapp" not in s.lower()]
     elenco = "\n".join(f"{i + 1}. {s}" for i, s in enumerate(p))
     return f"""Ciao! 🐐 Ecco come ottenere il bonus *{b['name']}* ({b['amountLabel']}):
 
@@ -361,7 +361,7 @@ Link da usare (contano i clienti per canale):
 def whatsapp_business(attive, oggi):
     menu = "\n".join(f"• {b['name']} — {b['amountLabel']}" for b in attive)
     rapide = "\n\n".join(blocco_risposte(b, oggi) for b in attive)
-    n_rapide = 3 + sum(2 if b.get("corta") else 1 for b in attive)
+    n_rapide = 7 + sum(2 if b.get("corta") else 1 for b in attive)
     return f"""# Kit WhatsApp Business
 
 > Generato da data.js il {G.data_it(oggi)}. Si carica **una volta** nell'app
@@ -374,11 +374,13 @@ def whatsapp_business(attive, oggi):
 Strumenti per l'azienda → Messaggio di benvenuto → Invia a: *Nuove chat*.
 
 ```
-Ciao! 🐐 Sei su GoatLink.
-Dimmi quale bonus ti interessa e ti mando subito passaggi e codice amico, gratis.
+Ciao! 🐐 Sono quello di GoatLink: qui ti risponde una persona vera, non un bot.
+Dimmi quale bonus ti interessa e ti mando passaggi e codice amico, un passo alla volta.
+Non paghi niente: quando apri con il mio invito, la banca dà un bonus anche a me.
 Se arrivi dal sito il nome del bonus è già nel messaggio: ti rispondo a breve.
 
 Promo attive oggi: {SITO}
+Nel canale WhatsApp ti avviso quando arriva una promo nuova: {G.CANALE}
 ```
 
 ## Messaggio di assenza
@@ -413,6 +415,32 @@ Le prime della lista sono quelle che pagano prima.
 Tutto fatto 👌 Ora tocca alla banca: i tempi di accredito sono quelli scritti nella guida del bonus.
 Due cose da non fare finché non arriva: chiudere il conto e portarlo a zero.
 Se passa la data e non vedi niente, scrivimi e controlliamo insieme.
+```
+
+### `/truffa` — "è una truffa?"
+
+```
+Domanda giusta 👍 No: il conto lo apri tu, direttamente sull'app o sul sito della banca.
+Io non tocco mai i tuoi soldi né i tuoi dati di accesso: ti passo solo il codice amico e ti dico cosa fare.
+```
+
+### `/costi` — "devo pagare qualcosa?"
+
+```
+No, niente. Alcune promo chiedono un deposito o una spesa minima: te lo dico prima, ed è scritto anche nella guida.
+```
+
+### `/guadagno` — "tu cosa ci guadagni?"
+
+```
+Te lo dico chiaro: quando apri con il mio invito, la banca dà un bonus anche a me.
+Tu prendi il tuo, io il mio, e il tuo non cambia di un centesimo.
+```
+
+### `/banca` — "devo cambiare banca?"
+
+```
+No: è un conto in più. La tua banca resta quella che hai.
 ```
 
 ### `/grazie` — dopo l'accredito

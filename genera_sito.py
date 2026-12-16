@@ -32,7 +32,7 @@ WA = "393421619836"   # numero WhatsApp di GoatLink (prefisso 39, senza +): si c
 CANALE = "https://whatsapp.com/channel/0029Vb8bdwD72WTyKrvBWZ1W"
 MOSTRA_CANALE = False  # ottobre 2026: canale WhatsApp tolto dalle guide; True per rimetterlo
                        # (home, chi siamo, termini e privacy vanno ripristinati a mano)
-BOX_CANALE = ('<div class="g-tg"><div class="g-tg-txt"><b>📣 Non perderti la prossima promo</b><span>Sul Canale WhatsApp ti avvisiamo quando un bonus sta per scadere e quando ne arriva uno nuovo verificato. Niente spam.</span></div>'
+BOX_CANALE = ('<div class="g-tg"><div class="g-tg-txt"><b>📣 Non perderti la prossima promo</b><span>Sul Canale WhatsApp ti avviso quando un bonus sta per scadere e quando ne arriva uno nuovo verificato. Niente spam.</span></div>'
               f'<a class="g-tg-btn" href="{CANALE}">Entra nel canale →</a></div>\n') if MOSTRA_CANALE else ''
 LINK_CANALE = f' &nbsp;·&nbsp; <a href="{CANALE}">Canale WhatsApp</a>' if MOSTRA_CANALE else ''
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
@@ -163,8 +163,8 @@ def guida(b, tutte, oggi):
     if b.get("codice_box", True):
         msg = f"Ciao! Vorrei il codice amico per il bonus {nome}"
         codice = (f'\n      <div class="g-code-block"><span class="g-code-label">{b.get("codice_etichetta") or "Codice amico"}</span>'
-                  f'<code id="code">Te lo diamo noi, gratis</code><a class="g-copy" style="text-decoration:none;display:inline-block" '
-                  f'href="https://wa.me/{WA}?text={attr(msg.replace(" ", "%20"))}">Richiedi su WhatsApp</a></div>')
+                  f'<code id="code">Te lo passo io</code><a class="g-copy" style="text-decoration:none;display:inline-block" '
+                  f'href="https://wa.me/{WA}?text={attr(msg.replace(" ", "%20"))}">Scrivimi su WhatsApp</a></div>')
 
     regole = ""
     if b.get("rules_ok"):
@@ -207,10 +207,11 @@ def guida(b, tutte, oggi):
         dettagli = (f'\n    <details class="g-more">\n      <summary>Guida completa, regole e casi particolari</summary>'
                     f'\n      <div class="g-more-in">{sezioni(b.get("sezioni_prima"))}{completa_passi}{regole}{sezioni(b.get("sezioni_dopo"))}{verdetto}'
                     f'\n      </div>\n    </details>\n')
-    cta = b.get("cta") or "Ricevi il link ufficiale su WhatsApp →"
-    nota = b.get("cta_nota") or f"Il bonus è erogato direttamente da {nome}. GoatLink non chiede alcun pagamento."
+    cta = b.get("cta") or "Scrivimi su WhatsApp: ti seguo io →"
+    nota = b.get("cta_nota") or (f"Ti risponde una persona vera, non un bot. Il bonus te lo paga {nome}; "
+                                  f"io non ti chiedo niente: quando apri con il mio invito, {nome} premia anche me.")
     rel_titolo, rel = correlati(b, tutte)
-    avviso = ('\n  <div class="g-expired">⏰ Questa promo è terminata. Scrivici su WhatsApp per essere avvisato se torna.</div>\n'
+    avviso = ('\n  <div class="g-expired">⏰ Questa promo è terminata. Scrivimi su WhatsApp e ti avviso io se torna.</div>\n'
               if scaduta else "")
     body_attr = f' data-bonus="{attr(nome)}"' + (f' data-expires="{b["expires"]}"' if b.get("expires") else "")
     bottone = (f'\n    <div class="g-cta-wrap"><a class="g-cta" href="https://wa.me/{WA}?text={attr(nome.replace(" ", "%20"))}">{cta}</a>'
@@ -293,7 +294,7 @@ def guida(b, tutte, oggi):
 
 {BOX_CANALE}<footer class="g-footer"><div class="g-wrap">
   <p>I bonus sono pagati direttamente da banche e piattaforme, dentro i loro programmi «Invita un amico». GoatLink non ha accordi commerciali con i marchi citati: i codici che ti passiamo sono codici amico, e chi li condivide può ricevere il premio che il regolamento prevede per chi invita. Per te nessun costo aggiuntivo e il tuo bonus non cambia. GoatLink non è sponsorizzato né approvato dai marchi citati e non è un intermediario finanziario. I prodotti finanziari e crypto comportano rischi; nessuna informazione qui è consulenza finanziaria o fiscale.</p>
-  <p style="margin-top:14px"><a href="chi-siamo.html">Chi siamo</a> &nbsp;·&nbsp; <a href="termini.html">Termini e Condizioni</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy &amp; Cookie</a> &nbsp;·&nbsp; <a href="https://wa.me/{WA}">Assistenza WhatsApp</a>{LINK_CANALE}</p>
+  <p style="margin-top:14px"><a href="chi-siamo.html">Chi c'è dietro</a> &nbsp;·&nbsp; <a href="termini.html">Termini e Condizioni</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy &amp; Cookie</a> &nbsp;·&nbsp; <a href="https://wa.me/{WA}">Assistenza WhatsApp</a>{LINK_CANALE}</p>
   <a href="index.html">© 2026 GoatLink</a>
 </div></footer>
 

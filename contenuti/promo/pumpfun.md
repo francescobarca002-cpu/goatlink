@@ -23,8 +23,8 @@ Link da usare (contano i clienti per canale):
   5. Se il bonus è a rate: fai almeno una transazione (acquisto o vendita) dall'app…
   (gli altri 2 passaggi sono nella guida)
 - **Attenzione (35–40 s):** "Ti chiede di muovere 40€, che restano tuoi. Il premio: a rate in 5 giorni o in un'unica volta."
-- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivici su WhatsApp."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Chiusura (40–45 s):** "Guida completa e codice amico: link in bio, oppure scrivimi su WhatsApp."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Reel 2 — Conviene davvero?
 
@@ -41,7 +41,7 @@ Link da usare (contano i clienti per canale):
   - ⚠️ difficoltà: medio
 - **Verdetto (28–33 s):** "35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro."
 - **Chiusura:** "Tutti i passaggi e il codice amico: link in bio."
-- **Testo fisso in basso:** "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+- **Testo fisso in basso:** "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Caption Instagram / TikTok
 
@@ -55,9 +55,9 @@ Tempo: finché la promo resta attiva.
 
 35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
 
-👉 Guida passo-passo e codice amico: link in bio (o scrivici su WhatsApp).
+👉 Guida passo-passo e codice amico: link in bio (o scrivimi su WhatsApp).
 
-Trasparenza: il codice che ti passiamo è un codice amico. Il tuo bonus non cambia, e chi lo condivide può ricevere il premio previsto per chi invita.
+Trasparenza: il codice che ti passo è il mio codice amico. Quando apri con il mio invito la banca dà un bonus anche a me; il tuo non cambia.
 I prodotti finanziari comportano rischi: questa non è consulenza.
 
 #bonusconto #contocorrente #risparmio #finanzapersonale #goatlink #pumpfun
@@ -68,7 +68,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 1. **Sondaggio:** "Conosci il bonus pump.fun?" → Sì / No
 2. **Numeri:** "35$ · 15 minuti · Acquisto pari al massimo mostrato in app · A rate in 5 giorni o in un'unica volta"
 3. **Link sticker:** "Guida + codice amico 👇" → `https://www.goatlink.it/pumpfun.html?utm_source=ig&utm_campaign=storia-pumpfun`
-   Testo piccolo: "Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia."
+   Testo piccolo: "Codice amico: la banca premia anche me. Il tuo bonus non cambia."
 
 ## Post per il Canale WhatsApp
 
@@ -82,9 +82,9 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
 
 Guida completa 👉 https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202612
-Per il codice amico scrivici in privato.
+Per il codice amico scrivimi in privato.
 
-_Codice amico: chi lo condivide può ricevere un premio. Il tuo bonus non cambia._
+_Codice amico: la banca premia anche me. Il tuo bonus non cambia._
 ```
 
 ## Risposte WhatsApp con i passaggi

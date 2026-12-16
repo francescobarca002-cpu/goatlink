@@ -10,11 +10,13 @@
 Strumenti per l'azienda → Messaggio di benvenuto → Invia a: *Nuove chat*.
 
 ```
-Ciao! 🐐 Sei su GoatLink.
-Dimmi quale bonus ti interessa e ti mando subito passaggi e codice amico, gratis.
+Ciao! 🐐 Sono quello di GoatLink: qui ti risponde una persona vera, non un bot.
+Dimmi quale bonus ti interessa e ti mando passaggi e codice amico, un passo alla volta.
+Non paghi niente: quando apri con il mio invito, la banca dà un bonus anche a me.
 Se arrivi dal sito il nome del bonus è già nel messaggio: ti rispondo a breve.
 
 Promo attive oggi: https://www.goatlink.it
+Nel canale WhatsApp ti avviso quando arriva una promo nuova: https://whatsapp.com/channel/0029Vb8bdwD72WTyKrvBWZ1W
 ```
 
 ## Messaggio di assenza
@@ -58,6 +60,32 @@ Due cose da non fare finché non arriva: chiudere il conto e portarlo a zero.
 Se passa la data e non vedi niente, scrivimi e controlliamo insieme.
 ```
 
+### `/truffa` — "è una truffa?"
+
+```
+Domanda giusta 👍 No: il conto lo apri tu, direttamente sull'app o sul sito della banca.
+Io non tocco mai i tuoi soldi né i tuoi dati di accesso: ti passo solo il codice amico e ti dico cosa fare.
+```
+
+### `/costi` — "devo pagare qualcosa?"
+
+```
+No, niente. Alcune promo chiedono un deposito o una spesa minima: te lo dico prima, ed è scritto anche nella guida.
+```
+
+### `/guadagno` — "tu cosa ci guadagni?"
+
+```
+Te lo dico chiaro: quando apri con il mio invito, la banca dà un bonus anche a me.
+Tu prendi il tuo, io il mio, e il tuo non cambia di un centesimo.
+```
+
+### `/banca` — "devo cambiare banca?"
+
+```
+No: è un conto in più. La tua banca resta quella che hai.
+```
+
 ### `/grazie` — dopo l'accredito
 
 ```
@@ -72,7 +100,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 19 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 23 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -81,7 +109,7 @@ Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va m
 ```
 Ciao! 🐐 *Revolut* (15€), si fa così:
 
-1. Registrati dal link che ti mandiamo e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.
+1. Registrati dal link che ti mando e controlla l'offerta sulla pagina che si apre: Revolut cambia spesso gli importi.
 2. Completa la verifica con documento e selfie.
 3. Ordina la carta Standard gratuita e attivala quando arriva.
 
@@ -180,7 +208,7 @@ Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va m
 ```
 Ciao! 🐐 *Coinbase* (20€), si fa così:
 
-1. Iscriviti dal link che ti mandiamo. Un solo account a persona.
+1. Iscriviti dal link che ti mando. Un solo account a persona.
 2. Completa la verifica dell'identità.
 
 👉 Link di invito: [LINK]
