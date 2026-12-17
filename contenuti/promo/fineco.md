@@ -1,6 +1,6 @@
 # Fineco — 50€
 
-> Generato da data.js il 16 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 17 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Scade il 10 febbraio · Banca · Stipendio, 2.500€ di carta o 5 ordini da 500€ totali · paga: Accredito in conto da fine aprile 2027
 
 Link da usare (contano i clienti per canale):

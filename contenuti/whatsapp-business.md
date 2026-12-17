@@ -1,6 +1,6 @@
 # Kit WhatsApp Business
 
-> Generato da data.js il 16 dicembre 2026. Si carica **una volta** nell'app
+> Generato da data.js il 17 dicembre 2026. Si carica **una volta** nell'app
 > (Impostazioni → Strumenti per l'azienda) e si aggiorna quando cambia il catalogo:
 > il piano del giorno avvisa quando una risposta rapida va aggiunta, cambiata o tolta.
 > Codici e link di invito non vanno MAI scritti qui: si incollano solo nell'app.
@@ -41,6 +41,7 @@ Nuovo contatto · Passaggi inviati · Attende accredito · Completato · Da ripr
 Ecco le promo attive oggi 👇
 • Revolut — 15€
 • Peanut — 10$
+• Trading 212 — 8€–100€
 • BBVA — 10€
 • pump.fun — 35$
 • Coinbase — 20€
@@ -102,7 +103,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 27 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 29 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -168,6 +169,39 @@ Perfetto! 🙌 Ultimi passi per *Peanut*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/peanut.html
+```
+
+### `/trading212` — Trading 212: apertura (1° messaggio)
+
+Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va mai scritto.
+
+```
+Ciao! 🐐 *Trading 212* (8€–100€), si fa così:
+
+1. Scrivimi su WhatsApp: ti passo il link di invito.
+2. Registrati dal link entro il 14/01/2027 e apri il conto Invest, non il CFD.
+
+👉 Link di invito: [LINK]
+
+Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
+```
+
+### `/trading2122` — Trading 212: dopo l'apertura (quando risponde FATTO)
+
+```
+Perfetto! 🙌 Ultimi passi per *Trading 212*:
+
+3. Verifica l'identità e deposita almeno 10€ entro 10 giorni.
+4. Entro 3 giorni lavorativi ricevi un'azione che vale da 8€ a 100€.
+5. Puoi venderla subito: i soldi si prelevano dopo 30 giorni.
+
+❌ Lo perdi se:
+• apri il conto CFD invece dell'Invest
+• non verifichi e non depositi entro 10 giorni
+• prelevi tutto o chiudi il conto subito dopo l'azione
+
+Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
+Guida completa: https://www.goatlink.it/trading212.html
 ```
 
 ### `/bbva` — BBVA: apertura (1° messaggio)
