@@ -2,12 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Giovedì 17 dicembre 2026
-- **🆕 Nuova promo: Trading 212 8€–100€** — Reel 1 (Tutorial) + post canale + aggiungi le risposte rapide /trading212 e /trading2122 in WhatsApp Business. → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
-- **⏳ ING scade tra 3 giorni (20 dicembre)** — Storia con countdown + post canale → [kit ing](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/ing.md)
-- **⏳ MyFin scade tra 14 giorni (31 dicembre)** — Reel 2 (Conviene davvero?) + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: Revolut** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)
-
 ## Venerdì 18 dicembre 2026
 - **🎬 Contenuto del giorno: Trading 212** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 
@@ -56,3 +50,9 @@
 ## Mercoledì 30 dicembre 2026
 - **⏳ MyFin scade domani (31 dicembre)** — Storia con countdown + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
 - **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+
+## Giovedì 31 dicembre 2026
+- **⏰ Ultimo giorno per MyFin** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus MyFin da 10€." → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
+- **⏳ Peanut scade tra 7 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
+- **⏳ Trading 212 scade tra 14 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **🎬 Contenuto del giorno: Buddybank** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)

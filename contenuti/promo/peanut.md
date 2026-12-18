@@ -1,6 +1,6 @@
 # Peanut — 10$
 
-> Generato da data.js il 17 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 18 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
 > Scade il 7 gennaio · Crypto · 100$ di spesa con la carta · paga: In Rewards in 1-2 giorni, si usa sugli acquisti
 
 Link da usare (contano i clienti per canale):
