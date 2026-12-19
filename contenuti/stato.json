@@ -1,5 +1,5 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "attive": [
   "bbva",
   "buddybank",
@@ -15,6 +15,6 @@
  ],
  "nuove": [],
  "finite": [],
- "scelta": "trading212",
- "scelta_ieri": "revolut"
+ "scelta": "bbva",
+ "scelta_ieri": "trading212"
 }

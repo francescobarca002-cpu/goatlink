@@ -2,9 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Venerdì 18 dicembre 2026
-- **🎬 Contenuto del giorno: Trading 212** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
-
 ## Sabato 19 dicembre 2026
 - **⏳ ING scade domani (20 dicembre)** — Storia con countdown + post canale → [kit ing](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/ing.md)
 - **🎬 Contenuto del giorno: BBVA** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
@@ -56,3 +53,7 @@
 - **⏳ Peanut scade tra 7 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ Trading 212 scade tra 14 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 - **🎬 Contenuto del giorno: Buddybank** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
+
+## Venerdì 1 gennaio 2027
+- **🛑 MyFin è terminata** — Post canale: "La promo MyFin è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /myfin e /myfin2 da WhatsApp Business.
+- **🎬 Contenuto del giorno: Coinbase** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
