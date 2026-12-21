@@ -1,6 +1,6 @@
 # Kit WhatsApp Business
 
-> Generato da data.js il 20 dicembre 2026. Si carica **una volta** nell'app
+> Generato da data.js il 21 dicembre 2026. Si carica **una volta** nell'app
 > (Impostazioni → Strumenti per l'azienda) e si aggiorna quando cambia il catalogo:
 > il piano del giorno avvisa quando una risposta rapida va aggiunta, cambiata o tolta.
 > Codici e link di invito non vanno MAI scritti qui: si incollano solo nell'app.
@@ -48,7 +48,6 @@ Ecco le promo attive oggi 👇
 • Crédit Agricole — 50€
 • MyFin — 10€
 • Buddybank — 50€
-• ING — 50€
 • Fineco — 50€
 
 Dimmi quale ti interessa e ti mando i passaggi.
@@ -103,7 +102,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 29 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 27 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -402,41 +401,6 @@ Perfetto! 🙌 Ultimi passi per *Buddybank*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/buddybank.html
-```
-
-### `/ing` — ING: apertura (1° messaggio)
-
-Sostituisci [CODICE] con il tuo codice amico **solo dentro l'app**: qui non va mai scritto.
-
-```
-Ciao! 🐐 *ING* (50€), si fa così:
-
-1. Dal sito ing.it o dall'app ING apri il Conto Corrente Arancio Più entro il 20/12/2026. Non l'Arancio Light: con quello niente bonus.
-2. Inserisci il codice amico e, prima di confermare, controlla che compaia nel riepilogo.
-3. Nella stessa richiesta chiedi la carta di debito.
-4. Tieni pronti documento e tessera sanitaria per la verifica dell'identità.
-
-👉 Codice amico: [CODICE]
-
-Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
-```
-
-### `/ing2` — ING: dopo l'apertura (quando risponde FATTO)
-
-```
-Perfetto! 🙌 Ultimi passi per *ING*:
-
-5. Mandati con un bonifico i soldi che ti servono per la spesa.
-6. Spendi 150€ con la carta entro il 28/02/2027, anche in più acquisti.
-7. I 50€ arrivano sul conto entro il 31/03/2027.
-
-❌ Lo perdi se:
-• apri l'Arancio Light invece dell'Arancio Più
-• confermi senza vedere il codice nel riepilogo
-• chiudi il conto prima che arrivi il bonus
-
-Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
-Guida completa: https://www.goatlink.it/ing.html
 ```
 
 ### `/fineco` — Fineco: apertura (1° messaggio)

@@ -2,10 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Domenica 20 dicembre 2026
-- **⏰ Ultimo giorno per ING** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus ING da 50€." → [kit ing](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/ing.md)
-- **🎬 Contenuto del giorno: Buddybank** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
-
 ## Lunedì 21 dicembre 2026
 - **🛑 ING è terminata** — Post canale: "La promo ING è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /ing e /ing2 da WhatsApp Business.
 - **🎬 Contenuto del giorno: Coinbase** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
@@ -56,3 +52,6 @@
 
 ## Sabato 2 gennaio 2027
 - **🎬 Contenuto del giorno: Crédit Agricole** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
+
+## Domenica 3 gennaio 2027
+- **🎬 Contenuto del giorno: Fineco** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
