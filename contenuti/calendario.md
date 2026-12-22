@@ -2,11 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Lunedì 21 dicembre 2026
-- **🛑 ING è terminata** — Post canale: "La promo ING è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /ing e /ing2 da WhatsApp Business.
-- **🎬 Contenuto del giorno: Coinbase** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
-- **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)
-
 ## Martedì 22 dicembre 2026
 - **🎬 Contenuto del giorno: Crédit Agricole** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
 
@@ -55,3 +50,8 @@
 
 ## Domenica 3 gennaio 2027
 - **🎬 Contenuto del giorno: Fineco** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
+
+## Lunedì 4 gennaio 2027
+- **⏳ Peanut scade tra 3 giorni (7 gennaio)** — Storia con countdown + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
+- **🎬 Contenuto del giorno: pump.fun** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
+- **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)

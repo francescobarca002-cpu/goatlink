@@ -1,5 +1,5 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "attive": [
   "bbva",
   "buddybank",
@@ -13,9 +13,7 @@
   "trading212"
  ],
  "nuove": [],
- "finite": [
-  "ing"
- ],
- "scelta": "coinbase",
- "scelta_ieri": "buddybank"
+ "finite": [],
+ "scelta": "creditagricole",
+ "scelta_ieri": "coinbase"
 }
