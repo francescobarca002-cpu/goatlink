@@ -2,9 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Mercoledì 23 dicembre 2026
-- **🎬 Contenuto del giorno: Fineco** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
-
 ## Giovedì 24 dicembre 2026
 - **⏳ Peanut scade tra 14 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ MyFin scade tra 7 giorni (31 dicembre)** — Reel 2 (Conviene davvero?) + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
@@ -56,3 +53,8 @@
 ## Martedì 5 gennaio 2027
 - **⏳ Crédit Agricole scade tra 7 giorni (12 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
 - **🎬 Contenuto del giorno: Revolut** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)
+
+## Mercoledì 6 gennaio 2027
+- **⏳ Peanut scade domani (7 gennaio)** — Storia con countdown + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
+- **⏳ Buddybank scade tra 14 giorni (20 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
+- **🎬 Contenuto del giorno: Trading 212** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
