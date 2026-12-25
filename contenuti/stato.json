@@ -1,5 +1,5 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "attive": [
   "bbva",
   "buddybank",
@@ -14,6 +14,6 @@
  ],
  "nuove": [],
  "finite": [],
- "scelta": "pumpfun",
- "scelta_ieri": "fineco"
+ "scelta": "myfin",
+ "scelta_ieri": "pumpfun"
 }

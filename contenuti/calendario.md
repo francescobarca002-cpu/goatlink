@@ -2,11 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Giovedì 24 dicembre 2026
-- **⏳ Peanut scade tra 14 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
-- **⏳ MyFin scade tra 7 giorni (31 dicembre)** — Reel 2 (Conviene davvero?) + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: pump.fun** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
-
 ## Venerdì 25 dicembre 2026
 - **🎬 Contenuto del giorno: MyFin** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
 
@@ -58,3 +53,8 @@
 - **⏳ Peanut scade domani (7 gennaio)** — Storia con countdown + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ Buddybank scade tra 14 giorni (20 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
 - **🎬 Contenuto del giorno: Trading 212** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+
+## Giovedì 7 gennaio 2027
+- **⏰ Ultimo giorno per Peanut** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Peanut da 10$." → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
+- **⏳ Trading 212 scade tra 7 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
