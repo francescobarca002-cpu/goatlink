@@ -2,9 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Venerdì 25 dicembre 2026
-- **🎬 Contenuto del giorno: MyFin** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-
 ## Sabato 26 dicembre 2026
 - **🎬 Contenuto del giorno: Peanut** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 
@@ -58,3 +55,7 @@
 - **⏰ Ultimo giorno per Peanut** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Peanut da 10$." → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ Trading 212 scade tra 7 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 - **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+
+## Venerdì 8 gennaio 2027
+- **🛑 Peanut è terminata** — Post canale: "La promo Peanut è finita. Le alternative più veloci oggi: Revolut (15€) e Trading 212 (8€–100€)." Togli le risposte rapide /peanut e /peanut2 da WhatsApp Business.
+- **🎬 Contenuto del giorno: pump.fun** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
