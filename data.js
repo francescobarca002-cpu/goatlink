@@ -1064,6 +1064,97 @@ const BONUSES = [
     "scadenza_etichetta": "Fino a esaurimento budget"
   },
   {
+    "slug": "zen",
+    "capitale": 0,
+    "name": "ZEN.COM",
+    "category": "Fintech",
+    "logo": null,
+    "emoji": "💚",
+    "amount": 2,
+    "currency": "€",
+    "amountLabel": "2-7€",
+    "minutes": 15,
+    "difficulty": "Facile",
+    "badge": "Nuova",
+    "payout": "Rimborso su un acquisto in bar o ristoranti",
+    "deposit": "3 pagamenti con la carta",
+    "expires": null,
+    "updated": "2026-12-27",
+    "featured": false,
+    "countInTotal": false,
+    "source": "https://ask.zen.com/hc/en-us/articles/27690122737692-What-is-the-ZEN-Referral-Program",
+    "seo_title": "Bonus ZEN.COM 2-7€ e 3 mesi di piano Better (invito) — guida 2027 | GoatLink",
+    "summary": "Conto multivaluta con carta virtuale gratuita. Ti registri con un invito, ordini la carta e fai <strong>3 pagamenti entro 30 giorni</strong> dalla verifica. Ricevi un premio da <strong>2 a 7€</strong>, da usare come rimborso su un acquisto in bar, ristoranti o panetterie, e 3 mesi gratuiti del piano Better.",
+    "code": null,
+    "steps": [
+      "Registrati su ZEN.COM dal <strong>link di invito</strong>: scrivimi su WhatsApp e te lo passo in privato. Apri un conto <strong>personale</strong>; non devi aver mai avuto un conto ZEN.",
+      "Completa la <strong>verifica dell'identità</strong>. Da qui partono i 30 giorni.",
+      "Ordina la <strong>carta virtuale gratuita</strong>. Puoi usarla online o aggiungerla ad Apple Pay o Google Pay.",
+      "Ricarica quanto ti serve per tre piccoli acquisti.",
+      "Fai <strong>3 pagamenti con la carta ZEN</strong> entro 30 giorni dalla verifica. Non è previsto un importo minimo, salvo diversa indicazione nell'app. <strong>Non contano</strong> ricariche, prelievi, trasferimenti, crypto, gift card e gioco.",
+      "Cerca nella <strong>Reward Zone</strong> dell'app la <strong>Joy Stone</strong>, il premio da 2 a 7€. Usala su un pagamento fatto con la carta ZEN in un bar, ristorante, fast food o panetteria: l'importo ti torna sul conto.",
+      "Prima che finiscano i 3 mesi gratuiti passa al piano <strong>Good</strong>, senza canone: altrimenti Better costa <strong>2,99€ al mese</strong>."
+    ],
+    "corta": {
+      "apri": [
+        "Registrati dal <strong>link</strong> che ti mando, con un conto personale.",
+        "Verifica l'identità e ordina la <strong>carta virtuale gratuita</strong>."
+      ],
+      "poi": [
+        "Fai <strong>3 pagamenti</strong> con la carta entro 30 giorni dalla verifica.",
+        "Usa la <strong>Joy Stone</strong> (2-7€) su un acquisto al bar o al ristorante: la trovi nella Reward Zone.",
+        "Entro 3 mesi passa al piano <strong>Good</strong>, che non ha canone."
+      ],
+      "perdi": [
+        "non ti registri dal link",
+        "fai ricariche, trasferimenti, crypto o gift card invece di acquisti normali",
+        "superi i 30 giorni dalla verifica"
+      ]
+    },
+    "rules_ok": [
+      "Il valore della Joy Stone va da 2 a 7€ e non lo scegli tu: lo vedi nell'app.",
+      "La Joy Stone vale per <strong>un solo acquisto</strong>. Usala su uno che costa almeno quanto il premio: con una Stone da 7€ su un caffè da 1€ ti torna solo 1€.",
+      "Anche io, che ti invito, ricevo 20€ quando completi i 3 pagamenti. Te lo dico perché è giusto che tu lo sappia: il tuo bonus non cambia."
+    ],
+    "rules_ko": [
+      "<strong>Non contano</strong> ricariche, prelievi, trasferimenti, acquisti di crypto, gift card e carte prepagate, gioco d'azzardo, money transfer e cambi valuta.",
+      "Finiti i 3 mesi gratuiti il piano Better costa <strong>2,99€ al mese</strong>. Se non ti serve, passa a Good prima.",
+      "Il premio non è denaro libero sul conto: è un rimborso su un acquisto in una categoria ammessa. I pagamenti fatti tramite intermediari come PayPal o Curve possono non essere riconosciuti.",
+      "<strong>ZEN.COM non è una banca</strong>: è un istituto di moneta elettronica lituano e il saldo non ha la garanzia dei depositi bancari. Tienici solo quello che ti serve per spendere.",
+      "Gli inviti non hanno una data di fine dichiarata, ma ZEN.COM può cambiarli o chiuderli."
+    ],
+    "faq": [
+      {
+        "q": "Quanto vale il bonus ZEN.COM?",
+        "a": "Da 2 a 7€, sotto forma di Joy Stone: un rimborso su un acquisto con la carta ZEN in bar, ristoranti, fast food o panetterie. In più hai 3 mesi gratuiti del piano Better."
+      },
+      {
+        "q": "Quanto devo spendere?",
+        "a": "Servono 3 pagamenti con la carta ZEN entro 30 giorni dalla verifica dell'identità. Non è previsto un importo minimo, salvo diversa indicazione nell'app."
+      },
+      {
+        "q": "ZEN.COM ha un canone?",
+        "a": "Il piano Better è gratuito per 3 mesi, poi costa 2,99€ al mese. Il piano Good non ha canone: puoi passarci dall'app prima che finisca la prova."
+      },
+      {
+        "q": "I soldi sono garantiti?",
+        "a": "Non come in banca: ZEN.COM è un istituto di moneta elettronica e il saldo non è coperto dalla garanzia dei depositi bancari."
+      }
+    ],
+    "why": "Bastano tre piccoli acquisti che faresti comunque. Il premio è contenuto, ma non devi lasciare soldi fermi.",
+    "pros": [
+      "Tre acquisti senza importo minimo",
+      "Carta virtuale gratuita",
+      "3 mesi di piano Better inclusi"
+    ],
+    "cons": [
+      "Il premio si usa solo in bar, ristoranti e simili",
+      "Dopo 3 mesi Better costa 2,99€ al mese"
+    ],
+    "codice_box": false,
+    "scadenza_etichetta": "Scadenza non comunicata"
+  },
+  {
     "slug": "revolut",
     "capitale": 0,
     "name": "Revolut",

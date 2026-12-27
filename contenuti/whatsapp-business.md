@@ -1,6 +1,6 @@
 # Kit WhatsApp Business
 
-> Generato da data.js il 26 dicembre 2026. Si carica **una volta** nell'app
+> Generato da data.js il 27 dicembre 2026. Si carica **una volta** nell'app
 > (Impostazioni → Strumenti per l'azienda) e si aggiorna quando cambia il catalogo:
 > il piano del giorno avvisa quando una risposta rapida va aggiunta, cambiata o tolta.
 > Codici e link di invito non vanno MAI scritti qui: si incollano solo nell'app.
@@ -46,6 +46,7 @@ Ecco le promo attive oggi 👇
 • pump.fun — 35$
 • Coinbase — 20€
 • Crédit Agricole — 50€
+• ZEN.COM — 2-7€
 • MyFin — 10€
 • Buddybank — 50€
 • Fineco — 50€
@@ -102,7 +103,7 @@ Come si usano: quando ti chiedono un bonus mandi `/<promo>` (apertura + codice).
 alla volta, nel momento in cui gli serve, invece di un muro di testo.
 Etichetta la chat *Passaggi inviati* dopo il primo messaggio e *Attende accredito* dopo il secondo.
 
-In tutto sono 27 risposte rapide (WhatsApp Business ne tiene al massimo 50).
+In tutto sono 29 risposte rapide (WhatsApp Business ne tiene al massimo 50).
 
 ### `/revolut` — Revolut: apertura (1° messaggio)
 
@@ -333,6 +334,39 @@ Perfetto! 🙌 Ultimi passi per *Crédit Agricole*:
 
 Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
 Guida completa: https://www.goatlink.it/creditagricole.html
+```
+
+### `/zen` — ZEN.COM: apertura (1° messaggio)
+
+Sostituisci [LINK] con il tuo link di invito **solo dentro l'app**: qui non va mai scritto.
+
+```
+Ciao! 🐐 *ZEN.COM* (2-7€), si fa così:
+
+1. Registrati dal link che ti mando, con un conto personale.
+2. Verifica l'identità e ordina la carta virtuale gratuita.
+
+👉 Link di invito: [LINK]
+
+Quando hai finito scrivimi *FATTO* e ti mando gli ultimi passi 👍
+```
+
+### `/zen2` — ZEN.COM: dopo l'apertura (quando risponde FATTO)
+
+```
+Perfetto! 🙌 Ultimi passi per *ZEN.COM*:
+
+3. Fai 3 pagamenti con la carta entro 30 giorni dalla verifica.
+4. Usa la Joy Stone (2-7€) su un acquisto al bar o al ristorante: la trovi nella Reward Zone.
+5. Entro 3 mesi passa al piano Good, che non ha canone.
+
+❌ Lo perdi se:
+• non ti registri dal link
+• fai ricariche, trasferimenti, crypto o gift card invece di acquisti normali
+• superi i 30 giorni dalla verifica
+
+Se ti blocchi scrivimi qui, ti seguo fino all'accredito.
+Guida completa: https://www.goatlink.it/zen.html
 ```
 
 ### `/myfin` — MyFin: apertura (1° messaggio)

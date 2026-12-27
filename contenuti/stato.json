@@ -1,5 +1,5 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "attive": [
   "bbva",
   "buddybank",
@@ -10,10 +10,13 @@
   "peanut",
   "pumpfun",
   "revolut",
-  "trading212"
+  "trading212",
+  "zen"
  ],
- "nuove": [],
+ "nuove": [
+  "zen"
+ ],
  "finite": [],
- "scelta": "peanut",
- "scelta_ieri": "myfin"
+ "scelta": "pumpfun",
+ "scelta_ieri": "peanut"
 }

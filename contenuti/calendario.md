@@ -2,30 +2,28 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Sabato 26 dicembre 2026
-- **🎬 Contenuto del giorno: Peanut** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
-
 ## Domenica 27 dicembre 2026
-- **🎬 Contenuto del giorno: pump.fun** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
+- **🆕 Nuova promo: ZEN.COM 2-7€** — Reel 1 (Tutorial) + post canale + aggiungi le risposte rapide /zen e /zen2 in WhatsApp Business. → [kit zen](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/zen.md)
+- **🎬 Contenuto del giorno: pump.fun** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
 
 ## Lunedì 28 dicembre 2026
 - **⏳ MyFin scade tra 3 giorni (31 dicembre)** — Storia con countdown + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: Revolut** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)
+- **🎬 Contenuto del giorno: Revolut** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)
 - **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)
 
 ## Martedì 29 dicembre 2026
 - **⏳ Crédit Agricole scade tra 14 giorni (12 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
-- **🎬 Contenuto del giorno: Trading 212** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **🎬 Contenuto del giorno: Trading 212** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 
 ## Mercoledì 30 dicembre 2026
 - **⏳ MyFin scade domani (31 dicembre)** — Storia con countdown + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+- **🎬 Contenuto del giorno: ZEN.COM** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit zen](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/zen.md)
 
 ## Giovedì 31 dicembre 2026
 - **⏰ Ultimo giorno per MyFin** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus MyFin da 10€." → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
 - **⏳ Peanut scade tra 7 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ Trading 212 scade tra 14 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
-- **🎬 Contenuto del giorno: Buddybank** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
+- **🎬 Contenuto del giorno: BBVA** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
 
 ## Venerdì 1 gennaio 2027
 - **🛑 MyFin è terminata** — Post canale: "La promo MyFin è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /myfin e /myfin2 da WhatsApp Business.
@@ -54,8 +52,12 @@
 ## Giovedì 7 gennaio 2027
 - **⏰ Ultimo giorno per Peanut** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Peanut da 10$." → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
 - **⏳ Trading 212 scade tra 7 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
-- **🎬 Contenuto del giorno: BBVA** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+- **🎬 Contenuto del giorno: ZEN.COM** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit zen](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/zen.md)
 
 ## Venerdì 8 gennaio 2027
 - **🛑 Peanut è terminata** — Post canale: "La promo Peanut è finita. Le alternative più veloci oggi: Revolut (15€) e Trading 212 (8€–100€)." Togli le risposte rapide /peanut e /peanut2 da WhatsApp Business.
-- **🎬 Contenuto del giorno: pump.fun** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
+- **🎬 Contenuto del giorno: BBVA** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
+
+## Sabato 9 gennaio 2027
+- **⏳ Crédit Agricole scade tra 3 giorni (12 gennaio)** — Storia con countdown + post canale → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
+- **🎬 Contenuto del giorno: Buddybank** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
