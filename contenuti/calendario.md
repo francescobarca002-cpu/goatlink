@@ -2,11 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Lunedì 28 dicembre 2026
-- **⏳ MyFin scade tra 3 giorni (31 dicembre)** — Storia con countdown + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: Revolut** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)
-- **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)
-
 ## Martedì 29 dicembre 2026
 - **⏳ Crédit Agricole scade tra 14 giorni (12 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
 - **🎬 Contenuto del giorno: Trading 212** — Reel 1 — Tutorial, pubblica alle 19:00–20:30 (fascia migliore) → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
@@ -60,3 +55,9 @@
 
 ## Domenica 10 gennaio 2027
 - **🎬 Contenuto del giorno: Coinbase** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
+
+## Lunedì 11 gennaio 2027
+- **⏳ Trading 212 scade tra 3 giorni (14 gennaio)** — Storia con countdown + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **⏳ Crédit Agricole scade domani (12 gennaio)** — Storia con countdown + post canale → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
+- **🎬 Contenuto del giorno: Fineco** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
+- **📣 Lunedì: riepilogo settimanale sul canale** (testo sotto)
