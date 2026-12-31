@@ -2,10 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Mercoledì 30 dicembre 2026
-- **⏳ MyFin scade domani (31 dicembre)** — Storia con countdown + post canale → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **🎬 Contenuto del giorno: ZEN.COM** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit zen](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/zen.md)
-
 ## Giovedì 31 dicembre 2026
 - **⏰ Ultimo giorno per MyFin** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus MyFin da 10€." → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
 - **⏳ Peanut scade tra 7 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
@@ -61,3 +57,9 @@
 ## Martedì 12 gennaio 2027
 - **⏰ Ultimo giorno per Crédit Agricole** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Crédit Agricole da 50€." → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
 - **🎬 Contenuto del giorno: pump.fun** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit pumpfun](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/pumpfun.md)
+
+## Mercoledì 13 gennaio 2027
+- **🛑 Crédit Agricole è terminata** — Post canale: "La promo Crédit Agricole è finita. Le alternative più veloci oggi: Revolut (15€) e Trading 212 (8€–100€)." Togli le risposte rapide /creditagricole e /creditagricole2 da WhatsApp Business.
+- **⏳ Trading 212 scade domani (14 gennaio)** — Storia con countdown + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **⏳ Buddybank scade tra 7 giorni (20 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
+- **🎬 Contenuto del giorno: Coinbase** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
