@@ -1,13 +1,13 @@
 # ZEN.COM — 2-7€
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Fintech · 3 pagamenti con la carta · paga: Rimborso su un acquisto in bar o ristoranti
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/zen.html?utm_source=ig&utm_campaign=storia-zen`
-- TikTok: `https://www.goatlink.it/zen.html?utm_source=tiktok&utm_campaign=zen-202612`
-- Canale WhatsApp: `https://www.goatlink.it/zen.html?utm_source=canale&utm_campaign=zen-202612`
+- TikTok: `https://www.goatlink.it/zen.html?utm_source=tiktok&utm_campaign=zen-202701`
+- Canale WhatsApp: `https://www.goatlink.it/zen.html?utm_source=canale&utm_campaign=zen-202701`
 
 ## Reel 1 — Tutorial
 
@@ -80,7 +80,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Bastano tre piccoli acquisti che faresti comunque. Il premio è contenuto, ma non devi lasciare soldi fermi.
 
-Guida completa 👉 https://www.goatlink.it/zen.html?utm_source=canale&utm_campaign=zen-202612
+Guida completa 👉 https://www.goatlink.it/zen.html?utm_source=canale&utm_campaign=zen-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

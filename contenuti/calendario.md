@@ -2,12 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Giovedì 31 dicembre 2026
-- **⏰ Ultimo giorno per MyFin** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus MyFin da 10€." → [kit myfin](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/myfin.md)
-- **⏳ Peanut scade tra 7 giorni (7 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit peanut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/peanut.md)
-- **⏳ Trading 212 scade tra 14 giorni (14 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
-- **🎬 Contenuto del giorno: BBVA** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit bbva](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/bbva.md)
-
 ## Venerdì 1 gennaio 2027
 - **🛑 MyFin è terminata** — Post canale: "La promo MyFin è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /myfin e /myfin2 da WhatsApp Business.
 - **🎬 Contenuto del giorno: Coinbase** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
@@ -63,3 +57,7 @@
 - **⏳ Trading 212 scade domani (14 gennaio)** — Storia con countdown + post canale → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 - **⏳ Buddybank scade tra 7 giorni (20 gennaio)** — Reel 2 (Conviene davvero?) + post canale → [kit buddybank](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/buddybank.md)
 - **🎬 Contenuto del giorno: Coinbase** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
+
+## Giovedì 14 gennaio 2027
+- **⏰ Ultimo giorno per Trading 212** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Trading 212 da 8€–100€." → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
+- **🎬 Contenuto del giorno: Fineco** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)

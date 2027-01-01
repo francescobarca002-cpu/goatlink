@@ -1,13 +1,13 @@
 # Revolut — 15€
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Fintech · 3 spese da 5€ · paga: Pagato in 2 giorni
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/revolut.html?utm_source=ig&utm_campaign=storia-revolut`
-- TikTok: `https://www.goatlink.it/revolut.html?utm_source=tiktok&utm_campaign=revolut-202612`
-- Canale WhatsApp: `https://www.goatlink.it/revolut.html?utm_source=canale&utm_campaign=revolut-202612`
+- TikTok: `https://www.goatlink.it/revolut.html?utm_source=tiktok&utm_campaign=revolut-202701`
+- Canale WhatsApp: `https://www.goatlink.it/revolut.html?utm_source=canale&utm_campaign=revolut-202701`
 
 ## Reel 1 — Tutorial
 
@@ -80,7 +80,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Tre spese da 5€ e hai finito. Controlla l'offerta sulla pagina che si apre: Revolut cambia campagna spesso.
 
-Guida completa 👉 https://www.goatlink.it/revolut.html?utm_source=canale&utm_campaign=revolut-202612
+Guida completa 👉 https://www.goatlink.it/revolut.html?utm_source=canale&utm_campaign=revolut-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

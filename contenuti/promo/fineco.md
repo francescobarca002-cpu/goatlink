@@ -1,13 +1,13 @@
 # Fineco — 50€
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Scade il 10 febbraio · Banca · Stipendio, 2.500€ di carta o 5 ordini da 500€ totali · paga: Accredito in conto da fine aprile 2027
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/fineco.html?utm_source=ig&utm_campaign=storia-fineco`
-- TikTok: `https://www.goatlink.it/fineco.html?utm_source=tiktok&utm_campaign=fineco-202612`
-- Canale WhatsApp: `https://www.goatlink.it/fineco.html?utm_source=canale&utm_campaign=fineco-202612`
+- TikTok: `https://www.goatlink.it/fineco.html?utm_source=tiktok&utm_campaign=fineco-202701`
+- Canale WhatsApp: `https://www.goatlink.it/fineco.html?utm_source=canale&utm_campaign=fineco-202701`
 
 ## Reel 1 — Tutorial
 
@@ -82,7 +82,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 È l’unica promo del catalogo che ti lascia scegliere come sbloccarla, e ti dà tempo fino a metà aprile per farlo. In cambio chiede pazienza: l’accredito arriva a fine aprile 2027 e va confermato con una firma.
 
-Guida completa 👉 https://www.goatlink.it/fineco.html?utm_source=canale&utm_campaign=fineco-202612
+Guida completa 👉 https://www.goatlink.it/fineco.html?utm_source=canale&utm_campaign=fineco-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

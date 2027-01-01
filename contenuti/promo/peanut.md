@@ -1,13 +1,13 @@
 # Peanut — 10$
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Scade il 7 gennaio · Crypto · 100$ di spesa con la carta · paga: In Rewards in 1-2 giorni, si usa sugli acquisti
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/peanut.html?utm_source=ig&utm_campaign=storia-peanut`
-- TikTok: `https://www.goatlink.it/peanut.html?utm_source=tiktok&utm_campaign=peanut-202612`
-- Canale WhatsApp: `https://www.goatlink.it/peanut.html?utm_source=canale&utm_campaign=peanut-202612`
+- TikTok: `https://www.goatlink.it/peanut.html?utm_source=tiktok&utm_campaign=peanut-202701`
+- Canale WhatsApp: `https://www.goatlink.it/peanut.html?utm_source=canale&utm_campaign=peanut-202701`
 
 ## Reel 1 — Tutorial
 
@@ -82,7 +82,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Funziona con spese che faresti comunque: se hai acquisti in programma, li fai con la carta Peanut e ti tornano 10$. Non serve stipendio né capitale da lasciare fermo.
 
-Guida completa 👉 https://www.goatlink.it/peanut.html?utm_source=canale&utm_campaign=peanut-202612
+Guida completa 👉 https://www.goatlink.it/peanut.html?utm_source=canale&utm_campaign=peanut-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

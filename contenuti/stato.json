@@ -1,12 +1,11 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "attive": [
   "bbva",
   "buddybank",
   "coinbase",
   "creditagricole",
   "fineco",
-  "myfin",
   "peanut",
   "pumpfun",
   "revolut",
@@ -14,7 +13,9 @@
   "zen"
  ],
  "nuove": [],
- "finite": [],
- "scelta": "bbva",
- "scelta_ieri": "zen"
+ "finite": [
+  "myfin"
+ ],
+ "scelta": "coinbase",
+ "scelta_ieri": "bbva"
 }

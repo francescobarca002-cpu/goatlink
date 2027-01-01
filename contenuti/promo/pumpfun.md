@@ -1,13 +1,13 @@
 # pump.fun — 35$
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Crypto · Acquisto pari al massimo mostrato in app · paga: A rate in 5 giorni o in un'unica volta
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/pumpfun.html?utm_source=ig&utm_campaign=storia-pumpfun`
-- TikTok: `https://www.goatlink.it/pumpfun.html?utm_source=tiktok&utm_campaign=pumpfun-202612`
-- Canale WhatsApp: `https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202612`
+- TikTok: `https://www.goatlink.it/pumpfun.html?utm_source=tiktok&utm_campaign=pumpfun-202701`
+- Canale WhatsApp: `https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202701`
 
 ## Reel 1 — Tutorial
 
@@ -81,7 +81,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 35$ pari a quanto compri è uno dei rapporti più alti del catalogo, ma l'importo è personale e il rischio vero non sono le commissioni: sono le memecoin. Fatta con pochi dollari al giorno su monete grandi e rivendendo subito, costa pochi euro.
 
-Guida completa 👉 https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202612
+Guida completa 👉 https://www.goatlink.it/pumpfun.html?utm_source=canale&utm_campaign=pumpfun-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

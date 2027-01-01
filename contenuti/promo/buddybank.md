@@ -1,13 +1,13 @@
 # Buddybank — 50€
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Scade il 20 gennaio · Banca · Ricarica 11€ + spesa da 10€ · paga: Entro 90 giorni, prelevabile
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/buddybank.html?utm_source=ig&utm_campaign=storia-buddybank`
-- TikTok: `https://www.goatlink.it/buddybank.html?utm_source=tiktok&utm_campaign=buddybank-202612`
-- Canale WhatsApp: `https://www.goatlink.it/buddybank.html?utm_source=canale&utm_campaign=buddybank-202612`
+- TikTok: `https://www.goatlink.it/buddybank.html?utm_source=tiktok&utm_campaign=buddybank-202701`
+- Canale WhatsApp: `https://www.goatlink.it/buddybank.html?utm_source=canale&utm_campaign=buddybank-202701`
 
 ## Reel 1 — Tutorial
 
@@ -82,7 +82,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Il bonus più facile rispetto allo sforzo richiesto: un pagamento da 10€ e hai finito, e i 50€ arrivano cash sul conto.
 
-Guida completa 👉 https://www.goatlink.it/buddybank.html?utm_source=canale&utm_campaign=buddybank-202612
+Guida completa 👉 https://www.goatlink.it/buddybank.html?utm_source=canale&utm_campaign=buddybank-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._

@@ -1,13 +1,13 @@
 # Trading 212 — 8€–100€
 
-> Generato da data.js il 31 dicembre 2026: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Scade il 14 gennaio · Trading · Deposito min. 10€ · paga: Azione entro 3 giorni lavorativi
 
 Link da usare (contano i clienti per canale):
 - Bio Instagram: `https://www.goatlink.it/?utm_source=ig&utm_campaign=bio`
 - Storie: `https://www.goatlink.it/trading212.html?utm_source=ig&utm_campaign=storia-trading212`
-- TikTok: `https://www.goatlink.it/trading212.html?utm_source=tiktok&utm_campaign=trading212-202612`
-- Canale WhatsApp: `https://www.goatlink.it/trading212.html?utm_source=canale&utm_campaign=trading212-202612`
+- TikTok: `https://www.goatlink.it/trading212.html?utm_source=tiktok&utm_campaign=trading212-202701`
+- Canale WhatsApp: `https://www.goatlink.it/trading212.html?utm_source=canale&utm_campaign=trading212-202701`
 
 ## Reel 1 — Tutorial
 
@@ -81,7 +81,7 @@ I prodotti finanziari comportano rischi: questa non è consulenza.
 
 Chiede solo un piccolo deposito, che resta tuo, e pochi minuti da telefono. In cambio il premio è un'estrazione fra 8€ e 100€ e il contante resta fermo 30 giorni.
 
-Guida completa 👉 https://www.goatlink.it/trading212.html?utm_source=canale&utm_campaign=trading212-202612
+Guida completa 👉 https://www.goatlink.it/trading212.html?utm_source=canale&utm_campaign=trading212-202701
 Per il codice amico scrivimi in privato.
 
 _Codice amico: la banca premia anche me. Il tuo bonus non cambia._
