@@ -1,6 +1,6 @@
 # pump.fun — 35$
 
-> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 2 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Crypto · Acquisto pari al massimo mostrato in app · paga: A rate in 5 giorni o in un'unica volta
 
 Link da usare (contano i clienti per canale):

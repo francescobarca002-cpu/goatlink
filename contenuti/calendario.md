@@ -2,10 +2,6 @@
 
 > Generato da data.js: se cambia una promo, cambia anche qui.
 
-## Venerdì 1 gennaio 2027
-- **🛑 MyFin è terminata** — Post canale: "La promo MyFin è finita. Le alternative più veloci oggi: Revolut (15€) e Peanut (10$)." Togli le risposte rapide /myfin e /myfin2 da WhatsApp Business.
-- **🎬 Contenuto del giorno: Coinbase** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit coinbase](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/coinbase.md)
-
 ## Sabato 2 gennaio 2027
 - **🎬 Contenuto del giorno: Crédit Agricole** — Reel 1 — Tutorial, pubblica alle 19:00 → [kit creditagricole](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/creditagricole.md)
 
@@ -61,3 +57,7 @@
 ## Giovedì 14 gennaio 2027
 - **⏰ Ultimo giorno per Trading 212** — Storia + post canale: "Oggi è l'ultimo giorno per il bonus Trading 212 da 8€–100€." → [kit trading212](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/trading212.md)
 - **🎬 Contenuto del giorno: Fineco** — Reel 2 — Conviene davvero?, pubblica alle 19:00–20:30 (fascia migliore) → [kit fineco](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/fineco.md)
+
+## Venerdì 15 gennaio 2027
+- **🛑 Trading 212 è terminata** — Post canale: "La promo Trading 212 è finita. Le alternative più veloci oggi: Revolut (15€) e BBVA (10€)." Togli le risposte rapide /trading212 e /trading2122 da WhatsApp Business.
+- **🎬 Contenuto del giorno: Revolut** — Reel 2 — Conviene davvero?, pubblica alle 19:00 → [kit revolut](https://github.com/francescobarca002-cpu/goatlink/blob/main/contenuti/promo/revolut.md)

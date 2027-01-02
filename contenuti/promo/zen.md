@@ -1,6 +1,6 @@
 # ZEN.COM — 2-7€
 
-> Generato da data.js il 1 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
+> Generato da data.js il 2 gennaio 2027: non modificare a mano, si rigenera ogni mattina.
 > Senza scadenza dichiarata · Fintech · 3 pagamenti con la carta · paga: Rimborso su un acquisto in bar o ristoranti
 
 Link da usare (contano i clienti per canale):

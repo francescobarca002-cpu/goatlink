@@ -1,5 +1,5 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "attive": [
   "bbva",
   "buddybank",
@@ -13,9 +13,7 @@
   "zen"
  ],
  "nuove": [],
- "finite": [
-  "myfin"
- ],
- "scelta": "coinbase",
- "scelta_ieri": "bbva"
+ "finite": [],
+ "scelta": "creditagricole",
+ "scelta_ieri": "coinbase"
 }
